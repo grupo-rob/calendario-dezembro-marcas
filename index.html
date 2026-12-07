@@ -6,7 +6,7 @@
 <title>Dezembro das marcas · calendário</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=Baskervville:ital@0;1&family=Geist:wght@400;600;800&family=Italiana&family=Montserrat:wght@400;600;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=Baskervville:ital@0;1&family=Geist:wght@400;600;700;800&family=Italiana&family=Montserrat:wght@400;600;800&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#111;--paper:#F4F2EE;--rule:#DDD8D0;--mute:#6E675E;--maxw:1100px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -106,73 +106,122 @@ img{max-width:100%}a{color:inherit}
 .rede .tl .it{border:1px solid #2a2a2a}
 .rede .tl .dt{font:400 19px 'Baskervville',serif}
 footer{background:#000;color:#8a847b;font-size:13px;padding-block:28px 40px;border-top:1px solid #222}
+
+
+/* status e tipo */
+.st{display:inline-block;font:700 10.5px/1 'Geist',sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;border-radius:999px;vertical-align:2px;white-space:nowrap;margin-left:4px}
+.st-ok{background:#1f6b3a;color:#fff}.st-wip{background:#b7791f;color:#fff}.st-tbd{background:#6E675E;color:#fff}.st-prop{background:#C4A46C;color:#1a1a1a}.st-wait{background:#EA8C3F;color:#1a1a1a}
+.ty{font:700 11px 'Geist',sans-serif;padding:3px 8px;border-radius:6px;white-space:nowrap}
+.ty-v{background:#111;color:#fff}.ty-m{background:#fff;color:#111;border:1px solid #111}
+/* resultados */
+.res{background:var(--paper);color:var(--ink)}
+.res h2{font:400 clamp(32px,5vw,52px)/1 'Baskervville',serif}
+.rcs{display:grid;gap:16px}
+.rc{background:#fff;border-radius:16px;padding:20px;border-top:8px solid #000}
+.rc.r-tmk{border-top-color:#EA8C3F}.rc.r-ogr{border-top-color:#B22222}
+.rc header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.rc h3{margin:0;font:400 26px 'Baskervville',serif}
+.rc.r-tmk h3{font:800 21px 'Montserrat',sans-serif}.rc.r-ogr h3{font:400 24px 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.rc header a{font-size:13px;color:var(--mute)}
+.kpis{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.kpi{background:var(--paper);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font:800 26px/1.1 'Geist',sans-serif;letter-spacing:-.02em}
+.kpi span{display:block;font-weight:600;font-size:13.5px}
+.kpi small{display:block;color:var(--mute);font-size:12.5px;line-height:1.4;margin-top:4px}
+.mini{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:10px;font-size:13.5px}
+.mini div{border:1px solid var(--rule);border-radius:12px;padding:10px 14px}
+.pts{margin-top:12px}.pts .k{font:800 11px 'Geist',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.pts ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+/* tabela Alline */
+.alline{background:#fff;color:#111}
+.alline h2{font:400 clamp(32px,5vw,52px)/1 'Baskervville',serif}
+.alline h3{margin:28px 0 10px;font:800 13px 'Geist',sans-serif;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.alline h3 i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.tblwrap{overflow-x:auto;border:1px solid var(--rule);border-radius:12px}
+table.cal{width:100%;border-collapse:collapse;font-size:13.5px;min-width:640px}
+table.cal th{text-align:left;font:700 11px 'Geist',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);background:var(--paper);padding:10px 12px}
+table.cal td{padding:9px 12px;border-top:1px solid var(--rule);vertical-align:top}
+table.cal td.d{font-weight:800;white-space:nowrap}
+.copy{margin-top:10px;font:600 13px 'Geist',sans-serif;padding:8px 14px;border-radius:999px;border:1px solid #111;background:#111;color:#fff;cursor:pointer}
+.copy.done{background:#1f6b3a;border-color:#1f6b3a}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--mute)}
+/* feed */
+details.fd{margin-top:14px;border:1px solid #000;border-radius:14px;background:#fff;padding:14px 18px}
+details.fd summary{cursor:pointer;font-weight:700}
+.feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:6px 16px;margin-top:12px;font-size:13.5px}
+.feed b{font:400 18px 'Baskervville',serif;margin-right:8px}
+.quote{font:italic 400 clamp(22px,3.2vw,30px)/1.25 'Baskervville',serif;margin:0 0 6px}
+/* propostas ogro */
+.prop{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.prop .card .when{font-size:12px}
+.reco{margin-top:12px;background:#1A1A1A;color:#EBE8E5;border-radius:14px;padding:16px 20px}
+.reco b{color:#C4A46C}
+.src{font-size:13px;opacity:.7;margin-top:14px}
+.src a{opacity:1}
+
 </style>
 </head>
 <body>
 
 <nav class="nav"><div class="wrap">
-<a href="#inicio">Dezembro</a><a href="#olivers">Øliver's</a><a href="#temakeria">Temakeria</a><a href="#ogro">Ogro Steaks</a><a href="#rede">Grupo ROB</a>
+<a href="#inicio">Dezembro</a><a href="#novembro">Novembro em números</a><a href="#olivers">Øliver's</a><a href="#temakeria">Temakeria</a><a href="#ogro">Ogro Steaks</a><a href="#alline">Calendário pra Alline</a><a href="#rede">Grupo ROB</a>
 </div></nav>
 
-<!-- CAPA -->
 <header class="cover" id="inicio"><div class="wrap">
 <div class="logos"><img src="img/olivers.svg" alt="Øliver's"><img src="img/tmk-badge.png" alt="Temakeria Universitária"><img src="img/ogro.svg" alt="Ogro Steaks" class="ogr"></div>
-<div class="eyebrow">Marketing Grupo ROB · semanal do ROB · dezembro de 2026</div>
+<div class="eyebrow">Marketing Grupo ROB · semanal do ROB · 08/12/2026</div>
 <h1>Dezembro<br><i>das marcas.</i></h1>
-<p>A campanha do mês de cada marca: o nome, a narrativa que amarra tudo e as ações que penduram nela, com data.</p>
+<p>Primeiro, o que novembro entregou no tráfego. Depois, a campanha de dezembro de cada marca: o nome, a narrativa e tudo o que pendura nela, com data. No fim, o calendário separado por marca pro calendário unificado da Alline.</p>
 <div class="facts">
 <div><b>01/12</b>Rabanada, SushiTone e Ogro Bells no cardápio</div>
 <div><b>04/12</b>Inauguração da Ogro São Gonçalo</div>
-<div><b>07/12</b>Natal com a Coca-Cola no delivery</div>
-<div><b>31/12</b>Réveillon Araruama</div>
+<div><b>10/12</b>Combos de Natal com a Coca-Cola no delivery</div>
+<div><b>31/12</b>Réveillon Øliver's Araruama</div>
 </div>
 </div></header>
+
+<!-- ================= NOVEMBRO ================= -->
+<section class="res" id="novembro"><div class="wrap sec" style="padding-bottom:56px">
+<div class="eyebrow" style="color:var(--mute)">Recap da semanal de 01/12</div>
+<h2>Novembro em números</h2>
+<p class="sub">O tráfego de cada marca em novembro, com o que muda em dezembro. Fontes: report mensal da Ghost, funil do cardápio próprio (Accon) e caderno do Victor.</p>
+<div class="rcs"><article class="rc r-olv"><header><h3>Øliver's · rede</h3><a href="https://dev-seven7.github.io/novembro-parcial-marcas/01-12/#olivers" target="_blank" rel="noopener">relatório completo →</a></header><div class="kpis"><div class="kpi"><b>R$ 14.784,93</b><span>investido em mídia paga</span><small>−38,4% contra outubro · Google parado desde 23/10</small></div><div class="kpi"><b>422</b><span>reservas no TagMe</span><small>eram 435 · 235 vieram do Meta</small></div><div class="kpi"><b>+1.148%</b><span>retorno das reservas do Meta</span><small>R$ 9.402,63 → 235 reservas, 2.133 pessoas · R$ 40,01 por reserva</small></div><div class="kpi"><b>+209%</b><span>delivery no Meta</span><small>R$ 2.029,21 → 52 pedidos, R$ 6.262,60 em vendas</small></div></div><div class="mini"><div><b>Copacabana</b> · conta do franqueado<br>R$ 3.637,65 → 104 pedidos · R$ 34,98 por pedido · +242%</div><div><b>Lapa</b> · conta do franqueado<br>R$ 1.164,08 → 30 pedidos · R$ 38,80 por pedido · +142%</div><div><b>Cardápio próprio</b> · 9 lojas<br>R$ 141.957,96 em 1.165 compras · 1,83% das visitas compram</div></div><div class="pts"><div class="k">Pra dezembro</div><ul><li>A verba caiu 38% e as reservas ficaram quase iguais: o salão é o canal que mais devolve.</li><li>Delivery por loja volta em Niterói, São Gonçalo e Maricá a partir de 04/12, com meta de pedido a até R$ 40.</li><li>Google: regularizar o pagamento e religar a busca da marca e a reserva por loja.</li><li>Lojas marcam comparecimento no TagMe a partir de 07/12.</li></ul></div></article><article class="rc r-tmk"><header><h3>Temakeria · Araruama e SG</h3><a href="https://dev-seven7.github.io/novembro-parcial-marcas/01-12/#temakeria" target="_blank" rel="noopener">relatório completo →</a></header><div class="kpis"><div class="kpi"><b>R$ 4.392,72</b><span>investido em mídia · Araruama</span><small>−24,5% contra outubro, redução prevista</small></div><div class="kpi"><b>147</b><span>pedidos no cardápio</span><small>+10,5% · eram 133</small></div><div class="kpi"><b>R$ 13.932,21</b><span>faturamento no cardápio</span><small>+2,2% · ticket R$ 94,78</small></div><div class="kpi"><b>R$ 29,88</b><span>de mídia por pedido</span><small>era R$ 43,72 · −31,6%</small></div></div><div class="mini"><div><b>Black Friday</b><br>a melhor semana do mês: 50 pedidos, 7,1 por dia</div><div><b>Instagram</b><br>114 dos 147 pedidos chegaram pelo link da bio · 62.726 pessoas alcançadas</div><div><b>São Gonçalo</b> · cardápio próprio<br>R$ 11.826,55 em 185 compras · 34,8% dos carrinhos viram compra</div></div><div class="pts"><div class="k">Pra dezembro</div><ul><li>Com menos verba, mais pedido: o criativo "Primeiro pedido com presente" trouxe pedido a R$ 10,03.</li><li>Fora da Black, 3,7 a 4,7 pedidos por dia: dezembro precisa manter o ritmo da semana da Black.</li></ul></div></article><article class="rc r-ogr"><header><h3>Ogro Steaks · todas as unidades</h3><a href="https://dev-seven7.github.io/novembro-parcial-marcas/01-12/#ogro" target="_blank" rel="noopener">relatório completo →</a></header><div class="kpis"><div class="kpi"><b>R$ 3.808,34</b><span>investido até 01/12</span><small>de R$ 9.000 aprovados até 17/12 · anúncios desde 26/11</small></div><div class="kpi"><b>320</b><span>leads da LP de SG</span><small>R$ 5,65 por lead · 420 cadastros no total</small></div><div class="kpi"><b>900</b><span>cliques pra pedir no site</span><small>454 só em 27/11, dia da Black</small></div><div class="kpi"><b>+10,9%</b><span>faturamento contra outubro</span><small>pedidos +12,2% · antes dos anúncios já vinha em +10%</small></div></div><div class="mini"><div><b>Instagram</b><br>198 mil visualizações (+450%) · 121 mil contas alcançadas · +809 seguidores</div><div><b>Orgânico, sem anúncio</b><br>+20% de visualizações e +88% de interações de 1º a 25/11</div><div><b>Unidades em queda</b><br>Araruama −18,2%, Macaé −18,7% e Copacabana −5,5%</div></div><div class="pts"><div class="k">Pra dezembro</div><ul><li>O crescimento veio antes da verba: o anúncio entrou numa conta que já subia.</li><li>Toda oferta passa por pedido de teste antes de ir ao ar (lição da Black a R$ 1,00).</li></ul></div></article></div>
+<p class="note">Pedidos e vendas do delivery vêm do Pixel do Meta e podem estar acima do real. O retorno das reservas é estimado (pessoas × R$ 55). Ogro em variação, sem valores de faturamento.</p>
+</div></section>
 
 <!-- ================= ØLIVER'S ================= -->
 <section class="olv" id="olivers"><div class="wrap brandhead">
 <img src="img/olivers.svg" alt="Øliver's">
 <div class="tag">Øliver's Pizza · campanha de dezembro</div>
-<h2>[Nome da campanha]<br><i>de dezembro.</i></h2>
-<div class="todo" style="max-width:720px"><div class="k">Narrativa central · Duda</div><p>A mensagem que amarra o mês da Øliver's, em uma ou duas frases.</p></div>
-<div class="owner">Analista: Eduarda · revisão: Manu</div>
+<h2>Mesa cheia<br><i>até 2027.</i></h2>
+<p class="quote">Dezembro é o mês em que a mesa da Øliver's não esvazia.</p>
+<p style="max-width:62ch;opacity:.85;margin:0">Começa com a volta da Pizza de Rabanada, enche no Natal e na festa das lojas, e só levanta depois da virada no Réveillon de Araruama, com casa nova em Piratininga. Cada peça do mês mostra a Øliver's como o lugar, no salão ou no delivery, onde a mesa fica cheia de gente e de pizza.</p>
+<div class="owner">Analista: Duda · revisão: Manu · <a href="https://dev-seven7.github.io/olivers-links/dezembro-mesa-cheia/" target="_blank" rel="noopener">link completo da marca →</a></div>
 </div></section>
 
 <div class="olv-body"><div class="wrap">
-<section class="sec"><h2>Arco narrativo</h2><p class="sub">Como a campanha começa, cresce e fecha no mês.</p>
+<section class="sec"><h2>Arco narrativo</h2><p class="sub">Três momentos de mesa, da mesa que abre até a mesa da virada.</p>
 <div class="arc">
-<div class="card"><div class="when">Começa · 01 a 13/12</div><h4>[a preencher]</h4><p>Pizza de Rabanada no cardápio e Natal com a Coca-Cola entrando no delivery.</p></div>
-<div class="card"><div class="when">Cresce · 14 a 24/12</div><h4>[a preencher]</h4><p>Aniversários de Niterói e Copacabana, Christmas Ticket e pré-inauguração da Região Oceânica.</p></div>
-<div class="card"><div class="when">Fecha · 25 a 31/12</div><h4>[a preencher]</h4><p>Natal, Réveillon Araruama e a apresentação da Øliver's Sushi.</p></div>
+<div class="card"><div class="when">Ato 1 · 01 a 13/12</div><h4>A mesa abre</h4><p><i>"Voltou a pizza que você espera o ano todo."</i></p><ul><li>Lançamento da Rabanada e influs</li><li>Retrospectiva "Nossas faixas de 2026"</li><li>Engajado do Mês de Natal</li><li>Zona Sul 360 em Copacabana</li></ul></div>
+<div class="card hl"><div class="when">Ato 2 · 10 a 25/12</div><h4>A mesa enche</h4><p><i>"Sua mesa completa de Natal."</i></p><ul><li>Combos de Natal com Coca-Cola 2L a partir de 10/12</li><li>Christmas Ticket nos pedidos de 14 a 25/12</li><li>Aniversários de Niterói (16/12) e Copacabana (17/12)</li><li>Save the Date de Piratininga</li></ul></div>
+<div class="card"><div class="when">Ato 3 · 26/12 a 08/01</div><h4>A mesa da virada</h4><p><i>"Em Araruama, a virada tem endereço."</i></p><ul><li>Réveillon Øliver's Araruama e Welcome 2027</li><li>Horários das festas</li><li>Øliver's Sushi no Réveillon</li><li>Inauguração de Piratininga em 08/01</li></ul></div>
 </div></section>
 
-<section class="sec"><h2>O que pendura na campanha</h2><p class="sub">Campanhas, ativações e estratégias do mês.</p>
+<section class="sec"><h2>O que pendura na campanha</h2><p class="sub">Produto, cupom, parceiro, influenciadores e tráfego.</p>
 <div class="grid">
-<div class="card hl"><div class="when">Produto · desde 01/12</div><h4>Pizza de Rabanada</h4><ul><li>Rabanada, doce de leite e canela, até o fim de dezembro</li><li>Parceiros e influenciadores da Rabanada</li></ul></div>
-<div class="card hl"><div class="when">Parceiro · a partir de 07/12</div><h4>Natal com a Coca-Cola</h4><ul><li>Só delivery: iFood, 99Food e cardápio próprio</li><li>Combos de pizza salgada + Rabanada + Coca (lata ou PET 1,5L, Fanta ou Sprite)</li><li>Christmas Ticket em todo pedido de combo, com cupom pro próximo pedido</li><li>5 Mega Premiados por loja e garrafinhas pros primeiros pedidos</li></ul></div>
-<div class="card"><div class="when">Ação · 16 e 17/12</div><h4>Aniversários de loja</h4><ul><li>Niterói 3 anos: cupom exclusivo de 16 a 23/12 no delivery (e benefício no à la carte)</li><li>Copacabana 2 anos: cupom exclusivo de 17 a 23/12, só delivery</li><li>Top 3 clientes de cada unidade ganham uma Pizza de Rabanada</li></ul></div>
-<div class="card"><div class="when">Tráfego · até 07/12</div><h4>Zona Sul 360 · Copacabana</h4><ul><li>Mais verba e criativos novos</li><li>Influenciadores e comércio local (academias, escolas, universidades)</li><li>Cupom dos 2 anos de Copa</li></ul></div>
-<div class="card"><div class="when">Evento · a partir de 10/12</div><h4>Pré-inauguração Região Oceânica</h4><ul><li>Artes pra aprovação da franqueada até 10/12</li><li>Soft open 07/01 e inauguração do salão 08/01</li></ul></div>
-<div class="card"><div class="when">Evento · 31/12</div><h4>Réveillon Araruama</h4><ul><li>Reservas pelo Tagme</li><li>Apresentação da Øliver's Sushi: display de mesa com QR pra LP de cadastro</li></ul></div>
-<div class="todo"><div class="k">Cupom · Duda</div><p>Cupons do mês e onde cada um roda.</p></div>
-<div class="todo"><div class="k">Influenciadores · Duda</div><p>Quem, quando e pra qual ação.</p></div>
-<div class="todo"><div class="k">Extras · Duda</div><p>O que mais entra no mês.</p></div>
+<div class="card hl"><div class="when">Parceiro · 10 a 25/12 · só delivery</div><h4>Natal com a Coca-Cola</h4><ul><li>Combos com Coca-Cola 2L, dois com Pizza de Rabanada, a partir de 10/12</li><li>Christmas Ticket de 14 a 25/12: cupom NATALOLVCOCA pro próximo pedido, no cardápio próprio, até 15/01</li><li>455 tickets normais e 45 Mega Premiados, divididos pelo faturamento do delivery</li><li>Arte e combos em aprovação com a Coca-Cola · <a href="https://dev-seven7.github.io/marketing-rede/dez-26/olivers-natal-coca/" target="_blank" rel="noopener">como funciona</a></li></ul></div>
+<div class="card"><div class="when">Cupons</div><h4>Do mês</h4><ul><li>NATALOLVCOCA · Christmas Ticket, 14 a 25/12 <span class="st st-wip">em fechamento</span></li><li>Aniversário de Niterói · 16 a 23/12 <span class="st st-tbd">a confirmar</span></li><li>Aniversário de Copa · 17 a 23/12, só delivery <span class="st st-tbd">a confirmar</span></li><li>OLVPIRATININGA · digital, a partir de 08/01 <span class="st st-wip">em fechamento</span></li></ul></div>
+<div class="card"><div class="when">Influenciadores</div><h4>Rabanada, Zona Sul, Natal e Piratininga</h4><ul><li>Rabanada: 6 influs (5 permutas e 1 paga), collabs em 07, 08 e 10/12</li><li>Zona Sul 360: 10 permutas nos stories e 3 pagos no feed</li><li>Natal Coca-Cola: 10 influenciadores</li><li>Piratininga: 10 influs validados pela franqueada até 14/12</li></ul></div>
+<div class="card"><div class="when">Tráfego</div><h4>Criativos do mês</h4><ul><li>Rabanada: topo, meio e fundo</li><li>Copacabana: 6 Reels aprovados</li><li>Lapa: criativos novos aprovados, falta 1 ajuste</li><li>Réveillon Araruama: 5 Reels de topo, objetivo reservas</li><li>Piratininga: topo a partir de 10/12, LP de cadastro em 24/12</li></ul></div>
+<div class="card"><div class="when">Ações</div><h4>Loja e cardápio</h4><ul><li>Banner de Natal com a Coca no cardápio próprio até 08/12</li><li>Top 3 clientes de cada loja ganham uma Rabanada (16 e 17/12) <span class="st st-tbd">a confirmar</span></li><li>Natal, Réveillon e horários agendados até 21/12</li><li>Zona Sul: academias, escolas e universidades perto de Copa</li></ul></div>
+<div class="card"><div class="when">Eventos</div><h4>Datas da casa</h4><ul><li>16/12 · Niterói 3 anos</li><li>17/12 · Copacabana 2 anos</li><li>24 e 31/12 · lojas fechadas, menos o Réveillon</li><li>31/12 · Réveillon Araruama, com reserva</li><li>07 e 08/01 · soft open e inauguração de Piratininga</li></ul></div>
 </div></section>
 
-<section class="sec"><h2>Cronograma</h2><p class="sub">Dezembro da Øliver's, por data.</p>
-<div class="tl">
-<div class="it"><span class="dt">01/12</span><span>Pizza de Rabanada no ar</span></div>
-<div class="it"><span class="dt">05/12</span><span>Fim do Gatola da Cartola</span></div>
-<div class="it"><span class="dt">até 07/12</span><span>Zona Sul 360 em Copacabana no ar</span></div>
-<div class="it"><span class="dt">07/12</span><span>Natal com a Coca-Cola no delivery</span></div>
-<div class="it"><span class="dt">10/12</span><span>Começa a pré-inauguração da Região Oceânica</span></div>
-<div class="it"><span class="dt">16/12</span><span>Niterói 3 anos</span></div>
-<div class="it"><span class="dt">17/12</span><span>Copacabana 2 anos</span></div>
-<div class="it"><span class="dt">25/12</span><span>Natal · fim do Christmas Ticket</span></div>
-<div class="it"><span class="dt">31/12</span><span>Réveillon Araruama + Øliver's Sushi</span></div>
-</div></section>
-
-<section class="sec" style="padding-bottom:56px"><h2>Referências visuais</h2><p class="sub">Preto e off-white, Baskervville, papel amassado, fotos de gente e de pizza.</p>
-<div class="refs"><div>referência 1</div><div>referência 2</div><div>referência 3</div><div>referência 4</div></div></section>
+<section class="sec" style="padding-bottom:56px"><h2>Cronograma</h2><p class="sub">Dezembro da Øliver's, por data.</p>
+<div class="tl"><div class="it"><span class="dt">01 a 31/12</span><span>Pizza de Rabanada no cardápio <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">01 a 31/12</span><span>Tráfego da Rabanada: topo, meio e fundo <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">até 05/12</span><span>Fim da ação com o Gatola da Cartola <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">06/12</span><span>Collab Nat Bianchi: stories do delivery de Copacabana <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">07, 08 e 10/12</span><span>Collabs da Rabanada com influenciadoras (influ, Deborah e Roberta) <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">dezembro</span><span>Zona Sul 360 em Copacabana: 10 permutas nos stories e 3 pagos no feed, academias, escolas e universidades <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">até 08/12</span><span>Banner de Natal com a Coca-Cola no topo do cardápio próprio <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">a partir de 10/12</span><span>Combos de Natal com Coca-Cola 2L, dois com Pizza de Rabanada (categoria Especial de Natal Øliver&#x27;s + Coca-Cola) <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">10/12</span><span>Carrossel do Natal com a Coca-Cola no feed <span class="st st-tbd">a confirmar</span></span></div><div class="it"><span class="dt">10 a 25/12</span><span>Natal Coca-Cola: 10 influenciadores <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">10/12</span><span>Piratininga: tráfego de topo e aquecimento <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">14 a 25/12</span><span>Christmas Ticket nos pedidos: cupom NATALOLVCOCA pro próximo pedido (cardápio próprio, 1 uso por CPF, até 15/01), 45 Mega Premiados <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">14/12</span><span>Piratininga: 10 influenciadores validados pela franqueada <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">16/12</span><span>Niterói 3 anos: cupom de 16 a 23/12 <span class="st st-tbd">a confirmar</span></span></div><div class="it"><span class="dt">17/12</span><span>Copacabana 2 anos: cupom de 17 a 23/12 <span class="st st-tbd">a confirmar</span></span></div><div class="it"><span class="dt">16 e 17/12</span><span>Top 3 clientes de cada loja ganham uma Pizza de Rabanada <span class="st st-tbd">a confirmar</span></span></div><div class="it"><span class="dt">19/12</span><span>Save the Date de Piratininga <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">20/12</span><span>Reservas abertas do Réveillon Araruama no feed <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">21/12</span><span>Horários das lojas no fim de ano <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">24/12</span><span>Lojas fechadas · Piratininga: LP de cadastro e tráfego <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">25/12</span><span>Natal · fim do Natal com a Coca-Cola <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">28/12</span><span>Resultado do Engajado do Mês de Natal <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">31/12</span><span>Réveillon Øliver&#x27;s Araruama, com reserva · lojas fechadas <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">31/12</span><span>Øliver&#x27;s Sushi: display com QR no Réveillon pra cadastro <span class="st st-tbd">a confirmar</span></span></div><div class="it"><span class="dt">07 e 08/01</span><span>Soft open e inauguração de Piratininga · cupom OLVPIRATININGA no digital <span class="st st-ok">fechado</span></span></div></div>
+<details class="fd"><summary>Feed de dezembro · um post por dia (fechado em 04/12)</summary><div class="feed"><div><b>02</b>O Diário da ØLV · Obrigado, fornecedores</div><div><b>03</b>Retrospectiva 2026 · collab Sabryna</div><div><b>04</b>Grinch da Rabanada</div><div><b>05</b>Trincado até o verão</div><div><b>06</b>Reels Simpatias pra 2027 · collab Nat Bianchi</div><div><b>07</b>Collab influ · Rabanada</div><div><b>08</b>Reels Rabanada · Todo dezembro · collab Deborah</div><div><b>09</b>Quem é você na mesa</div><div><b>10</b>Carrossel do Natal com a Coca · collab Roberta</div><div><b>11</b>Reels Presencial</div><div><b>12</b>Reels das 7 ondinhas · Réveillon</div><div><b>13</b>Memes de dezembro</div><div><b>14</b>Reels montagem da Marie</div><div><b>15</b>It&#x27;s time · Rabanada</div><div><b>16</b>Namorado x pizza</div><div><b>17</b>Meme · come uma pensando em outra</div><div><b>18</b>Um pedaço só? · Rabanada</div><div><b>19</b>POV: último sábado antes do Natal</div><div><b>20</b>Reservas abertas · Réveillon</div><div><b>21</b>Horários das lojas</div><div><b>22</b>Seleção dos 5 sabores</div><div><b>23</b>Rabanada · É MUITO importante que você aceite</div><div><b>24</b>Accio pizza!</div><div><b>25</b>Feliz Natal</div><div><b>27</b>Enquanto a Emily tá em Paris…</div><div><b>28</b>Reservado pra trend da semana</div><div><b>29</b>Dívida de pizza</div><div><b>30</b>Targaryen · Meta pra 2027</div><div><b>31</b>Welcome 2027</div></div><p class="src">Peças novas aguardam aprovação da Manu (#289). O dia 28 fica reservado pra trend da semana. Engajado do Mês de Natal ainda sem data.</p></details>
+</section>
 </div></div>
 
 <!-- ================= TEMAKERIA ================= -->
@@ -180,85 +229,82 @@ footer{background:#000;color:#8a847b;font-size:13px;padding-block:28px 40px;bord
 <img src="img/tmk-badge.png" alt="Temakeria Universitária">
 <div class="tag">Temakeria Universitária · campanha de dezembro</div>
 <h2><b>[Nome da campanha]</b>de dezembro</h2>
-<div class="todo" style="max-width:720px"><div class="k">Narrativa central · Emeric</div><p>A mensagem que amarra o mês da Temakeria, em uma ou duas frases.</p></div>
+<div class="todo" style="max-width:720px"><div class="k">Aguardando o link do Emeric</div><p>Campanha, narrativa e arco da Temakeria entram quando o link da marca chegar. Abaixo, o que já está no calendário.</p></div>
 <div class="owner">Analista: Emeric · revisão: Manu</div>
 </div>
 <div class="wrap">
-<section class="sec"><h2>Arco <em>narrativo</em></h2><p class="sub">Como a campanha começa, cresce e fecha no mês.</p>
+<section class="sec"><h2>Arco <em>narrativo</em></h2><p class="sub">Rascunho até o link do Emeric chegar.</p>
 <div class="arc">
 <div class="card"><div class="when">Começa · 01 a 13/12</div><h4>[a preencher]</h4><p>SushiTone no cardápio e São Gonçalo aberta aos domingos.</p></div>
 <div class="card"><div class="when">Cresce · 14 a 24/12</div><h4>[a preencher]</h4><p>Verão e férias, "fuga da ceia": até no Natal a gente é viciado em temaki.</p></div>
 <div class="card"><div class="when">Fecha · 25 a 31/12</div><h4>[a preencher]</h4><p>Barcos pra casal e a virada do ano.</p></div>
 </div></section>
-
-<section class="sec"><h2>O que <em>pendura</em> na campanha</h2><p class="sub">Campanhas, ativações e estratégias do mês.</p>
+<section class="sec"><h2>O que <em>pendura</em> na campanha</h2><p class="sub">O que já está no calendário.</p>
 <div class="grid">
-<div class="card hl"><div class="when">Produto · desde 01/12</div><h4>SushiTone</h4><ul><li>O produto de Natal da Temakeria, até o fim de dezembro</li><li>Entrando também no cardápio de São Gonçalo</li></ul></div>
+<div class="card hl"><div class="when">Produto · desde 01/12</div><h4>SushiTone</h4><ul><li>O produto de Natal da Temakeria, até o fim de dezembro</li><li>No cardápio de Araruama e de São Gonçalo</li></ul></div>
 <div class="card"><div class="when">Ação · a partir de 06/12</div><h4>São Gonçalo aos domingos</h4><ul><li>Google, iFood, 99 e cardápio atualizados</li><li>Post nas redes</li></ul></div>
-<div class="card"><div class="when">Narrativa · dezembro</div><h4>Verão, férias e fuga da ceia</h4><ul><li>Fim do ano letivo e produtos mais frescos, com camarão</li><li>"Até no Natal a gente é viciado em temaki"</li></ul></div>
 <div class="card"><div class="when">Produto · dezembro</div><h4>Barcos pra casal</h4><ul><li>Combinado de 40 a 50 peças pra dividir</li></ul></div>
 <div class="card"><div class="when">Tráfego · dezembro</div><h4>Araruama</h4><ul><li>Os criativos que mais venderam na Black viram base de dezembro e janeiro</li></ul></div>
 <div class="todo"><div class="k">Cupom · Emeric</div><p>Cupons do mês e onde cada um roda.</p></div>
 <div class="todo"><div class="k">Influenciadores · Emeric</div><p>Quem, quando e pra qual ação.</p></div>
-<div class="todo"><div class="k">Extras · Emeric</div><p>O que mais entra no mês.</p></div>
 </div></section>
-
-<section class="sec"><h2><em>Cronograma</em></h2><p class="sub">Dezembro da Temakeria, por data.</p>
-<div class="tl">
-<div class="it"><span class="dt">01/12</span><span>SushiTone no ar</span></div>
-<div class="it"><span class="dt">06/12</span><span>São Gonçalo abre aos domingos</span></div>
-<div class="it"><span class="dt">até 11/12</span><span>Calendário de dezembro agendado</span></div>
-<div class="it"><span class="dt">24 e 31/12</span><span>Lojas fechadas · 25/12 e 01/01 a confirmar</span></div>
-</div></section>
-
-<section class="sec" style="padding-bottom:56px"><h2>Referências <em>visuais</em></h2><p class="sub">Manual de marca v2: selo da franquia, fundo grafite, laranja como acento, Montserrat e Italiana.</p>
-<div class="refs"><div>referência 1</div><div>referência 2</div><div>referência 3</div><div>referência 4</div></div></section>
+<section class="sec" style="padding-bottom:56px"><h2><em>Cronograma</em></h2><p class="sub">Dezembro da Temakeria, por data.</p>
+<div class="tl"><div class="it"><span class="dt">01 a 31/12</span><span>SushiTone no cardápio (Araruama e São Gonçalo) <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">a partir de 06/12</span><span>São Gonçalo abre aos domingos (Google, iFood, 99 e cardápio atualizados) <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">dezembro</span><span>Barcos pra casal, de 40 a 50 peças <span class="st st-wait">aguardando Emeric</span></span></div><div class="it"><span class="dt">dezembro</span><span>Tráfego de Araruama com os criativos que mais venderam na Black <span class="st st-wait">aguardando Emeric</span></span></div><div class="it"><span class="dt">24 e 31/12</span><span>Lojas fechadas · 25/12 e 01/01 a confirmar <span class="st st-tbd">a confirmar</span></span></div></div>
+</section>
 </div></section>
 
 <!-- ================= OGRO ================= -->
 <section class="ogr" id="ogro"><div class="wrap brandhead">
 <img src="img/ogro.svg" alt="Ogro Steaks" style="height:clamp(40px,6vw,64px)">
 <div class="tag">Ogro Steaks · campanha de dezembro</div>
-<h2><span>[Nome da</span><br>campanha]</h2>
-<div class="hand">a árvore que amarra todas as bolinhas</div>
-<div class="todo" style="max-width:720px;margin-top:18px;color:#C4A46C"><div class="k">Narrativa central · Victor</div><p>A mensagem que amarra o mês da Ogro, em uma ou duas frases.</p></div>
-<div class="owner">Analista: Victor · revisão: Manu</div>
+<h2><span>Natal</span><br>de Ogro</h2>
+<div class="hand">O Natal de quem sabe o que é bom.</div>
+<p style="max-width:62ch;opacity:.85;margin:14px 0 0">2026 já deu. No Natal, o Ogro não dá desconto: dá presente. Pra você, de um ogro: Ogro Bells + batata Farm Frites.</p>
+<div class="owner">Analista: Victor · revisão: Manu · <a href="https://dev-seven7.github.io/caderno-victorpob/dezembro-26/" target="_blank" rel="noopener">link completo da marca →</a></div>
 </div></section>
 
 <div class="ogr-body"><div class="wrap">
-<section class="sec"><h2>Arco narrativo</h2><p class="sub">Como a campanha começa, cresce e fecha no mês.</p>
+<section class="sec"><h2>O mês em três atos</h2><p class="sub">Do presente que chega até a virada.</p>
 <div class="arc">
-<div class="card"><div class="when">Começa · 01 a 06/12</div><h4>[a preencher]</h4><p>Ogro Bells no cardápio e inauguração da Ogro São Gonçalo.</p></div>
-<div class="card"><div class="when">Cresce · 07 a 24/12</div><h4>[a preencher]</h4><p>Tráfego pós-inauguração, Zona Sul e parceria com a Farm Frites.</p></div>
-<div class="card"><div class="when">Fecha · 25 a 31/12</div><h4>[a preencher]</h4><p>Natal e virada nos quadros fixos da Ogro.</p></div>
+<div class="card"><div class="when">01 a 06/12</div><h4>Chegou o presente</h4><p>Ogro Bells no ar nas 14 lojas. São Gonçalo inaugura em 04/12.</p></div>
+<div class="card hl"><div class="when">07 a 24/12</div><h4>De um ogro pra outro</h4><p>Bells com batata de presente. O cliente passa a presentear também.</p></div>
+<div class="card"><div class="when">25 a 31/12</div><h4>Já deu por 2026</h4><p>Natal, sobra da ceia (SEMPASSAS) e a virada.</p></div>
 </div></section>
 
-<section class="sec"><h2>O que pendura na campanha</h2><p class="sub">Campanhas, ativações e estratégias do mês.</p>
+<section class="sec"><h2>Farm Frites · três caminhos</h2><p class="sub">A mesma verba (R$ 10 a 15 mil) com três propostas pra levar ao parceiro. Depende do sim da Farm Frites.</p>
+<div class="prop">
+<div class="card"><div class="when">A · 10 a 20/12</div><h4>Batata de presente</h4><ul><li>Pediu o Bells, ganha a batata no lacre de presente</li><li>32% da verba em anúncio</li><li>Melhor se a Farm Frites pagar em batata</li></ul></div>
+<div class="card"><div class="when">B · dezembro todo</div><h4>Combo de Natal</h4><ul><li>Combo Bells + batata, com a marca no nome do combo nos três canais</li><li>60% da verba em anúncio</li><li>Melhor se a verba vier em dinheiro</li></ul></div>
+<div class="card"><div class="when">C · dezembro todo</div><h4>Meta Ads nas regiões</h4><ul><li>O combo da B como oferta dos anúncios</li><li>85% da verba, reforço em Macaé, Copacabana, Araruama e Ilha</li><li>Melhor se a prioridade for venda onde faltou em novembro</li></ul></div>
+</div>
+<div class="reco"><b>Recomendação do Victor:</b> se a verba vier em produto, A. Se vier em dinheiro, C com o combo da B como oferta.</div>
+</section>
+
+<section class="sec"><h2>O que pendura na campanha</h2><p class="sub">Cupons, ações e influenciadores do mês.</p>
 <div class="grid">
-<div class="card hl"><div class="when">Produto · desde 01/12</div><h4>Ogro Bells</h4><ul><li>O burger de Natal da Ogro, até o fim de dezembro</li><li>Banner nas 14 lojas do cardápio digital</li></ul></div>
-<div class="card hl"><div class="when">Evento · 04/12</div><h4>Ogro São Gonçalo</h4><ul><li>Parceiros e influenciadores a partir de 03/12</li><li>Giveaway sorteado no dia da inauguração</li><li>Panfleto também nos pedidos da Øliver's e da Temakeria</li></ul></div>
-<div class="card"><div class="when">Tráfego · 04 a 17/12</div><h4>Pós-inauguração</h4><ul><li>Tráfego pra LP e pro cardápio digital de SG</li><li>Meta Ads nas unidades abaixo da meta</li></ul></div>
-<div class="card"><div class="when">Tráfego · até 07/12</div><h4>Zona Sul 360 · Copacabana</h4><ul><li>Junto com a Øliver's: verba, criativos novos e influenciadores</li></ul></div>
-<div class="card"><div class="when">Parceiro · a definir</div><h4>Farm Frites</h4><ul><li>Parceria pra bancar e vestir a campanha do mês</li><li>Budget de contrato a confirmar com o Mathias</li></ul></div>
-<div class="card"><div class="when">Conteúdo · 2ª semana</div><h4>Gravação com Jimmy e Igor</h4><ul><li>Cobre dezembro e janeiro</li><li>Especial de Natal do "Já deu por hoje"</li></ul></div>
-<div class="todo"><div class="k">Cupom · Victor</div><p>Cupons do mês e onde cada um roda.</p></div>
-<div class="todo"><div class="k">Influenciadores · Victor</div><p>Quem, quando e pra qual ação.</p></div>
-<div class="todo"><div class="k">Extras · Victor</div><p>O que mais entra no mês.</p></div>
+<div class="card hl"><div class="when">Cupom · a partir de 10/12</div><h4>Christmas Ticket do Ogro</h4><ul><li>Cartão de Natal dentro do pedido, com cupom NATALOGRO pro próximo pedido</li><li>R$ 30 ou R$ 50, pedido mínimo e validade com a Alline</li><li>500 cartões pras 14 lojas, assinado com a Farm Frites se fechar</li></ul></div>
+<div class="card"><div class="when">Cupons</div><h4>Do mês</h4><ul><li>OGROSG · 20% em SG</li><li>OGRO10 · impressos de SG</li><li>MCMANIS · LP de SG</li><li>Nome + 10 · influs de SG</li><li>SEMPASSAS · 26 a 28/12</li><li>Teto de 10%, cupom nunca no vídeo</li></ul></div>
+<div class="card"><div class="when">Ações · 10 a 23/12</div><h4>Pra o público entrar</h4><ul><li>Amigo Ogro (11 a 23/12): 20 histórias, presente na porta</li><li>O Sino do Ogro (10 a 20/12): stories todo dia</li><li>Natal da Firma (10 a 23/12): Copacabana e Botafogo</li></ul></div>
+<div class="card"><div class="when">Influenciadores</div><h4>SG e Natal</h4><ul><li>8 nomes de SG recebem desde 03/12, cada um com cupom próprio</li><li>Kit de Natal com Bells e batata de 10 a 12/12 (proposta)</li></ul></div>
+<div class="card"><div class="when">Tráfego</div><h4>Funil nas 14 lojas</h4><ul><li>Topo: posts que já deram certo no @ogro.steaks</li><li>Meio: Jimmy entregando o presente</li><li>Fundo: pede o Bells, a batata vai junto</li><li>Pós-inauguração de SG de 04 a 17/12</li></ul></div>
+<div class="card"><div class="when">Extras</div><h4>Rotina da marca</h4><ul><li>Panfleto nos pedidos da Øliver's e da Temakeria</li><li>Vida de Ogro aos sábados e TikTok</li><li>2 disparos de WhatsApp por semana</li><li>Gravação com Jimmy e Igor na 2ª semana</li></ul></div>
 </div></section>
 
-<section class="sec"><h2>Cronograma</h2><p class="sub">Dezembro da Ogro, por data.</p>
-<div class="tl">
-<div class="it"><span class="dt">01/12</span><span>Ogro Bells no ar</span></div>
-<div class="it"><span class="dt">03/12</span><span>Parceiros e influs de SG recebem</span></div>
-<div class="it"><span class="dt">04/12</span><span>Inauguração da Ogro São Gonçalo</span></div>
-<div class="it"><span class="dt">04 a 17/12</span><span>Tráfego pós-inauguração</span></div>
-<div class="it"><span class="dt">até 07/12</span><span>Zona Sul 360 em Copacabana</span></div>
-<div class="it"><span class="dt">2ª semana</span><span>Gravação com Jimmy e Igor</span></div>
-</div></section>
-
-<section class="sec" style="padding-bottom:56px"><h2>Referências visuais</h2><p class="sub">Preto quente, vermelho como preenchimento, off-white e kraft. Foto quente, imperfeição controlada, nada de gradiente.</p>
-<div class="refs" style="color:#8B1A1A"><div>referência 1</div><div>referência 2</div><div>referência 3</div><div>referência 4</div></div></section>
+<section class="sec" style="padding-bottom:56px"><h2>Cronograma</h2><p class="sub">Dezembro da Ogro, por data.</p>
+<div class="tl"><div class="it"><span class="dt">01 a 31/12</span><span>Ogro Bells no ar, banner nas 14 lojas <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">03/12</span><span>8 influenciadores de SG recebem, cada um com cupom próprio (nome + 10) <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">04/12</span><span>Inauguração da Ogro São Gonçalo + giveaway · cupons OGROSG (20%), OGRO10 (impressos) e MCMANIS (LP) <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">04 a 17/12</span><span>Tráfego pós-inauguração de SG: LP e Cardápio Digital <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">até 07/12</span><span>Zona Sul 360 em Copacabana, junto com a Øliver&#x27;s <span class="st st-wip">em fechamento</span></span></div><div class="it"><span class="dt">2ª semana</span><span>Gravação com Jimmy e Igor (dezembro, janeiro e especial de Natal) <span class="st st-tbd">a confirmar</span></span></div><div class="it"><span class="dt">10 a 31/12</span><span>Farm Frites: Ogro Bells + batata (proposta A, B ou C) + funil de anúncios nas 14 lojas <span class="st st-prop">proposta</span></span></div><div class="it"><span class="dt">a partir de 10/12</span><span>Christmas Ticket NATALOGRO: cupom de R$ 30 ou R$ 50 pro próximo pedido, até acabar <span class="st st-prop">proposta</span></span></div><div class="it"><span class="dt">10 a 12/12</span><span>Kit de Natal pros influenciadores, com Bells e batata <span class="st st-prop">proposta</span></span></div><div class="it"><span class="dt">10 a 20/12</span><span>O Sino do Ogro: stories todo dia com o número de presentes <span class="st st-prop">proposta</span></span></div><div class="it"><span class="dt">10 a 23/12</span><span>Natal da Firma: pedido de 5 burgers ou mais em Copacabana e Botafogo leva batata família <span class="st st-prop">proposta</span></span></div><div class="it"><span class="dt">11 a 23/12</span><span>Amigo Ogro: 20 histórias escolhidas, entrega de 21 a 23/12 <span class="st st-prop">proposta</span></span></div><div class="it"><span class="dt">16, 19 e 24/12</span><span>Cultura pop na véspera (Vingadores, Duna, série de bruxos) <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">25/12</span><span>Natal · Já deu por 2026 <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">26 a 28/12</span><span>SEMPASSAS: 10% pra quem cansou da sobra da ceia <span class="st st-ok">fechado</span></span></div><div class="it"><span class="dt">dezembro</span><span>Panfleto nos pedidos da Øliver&#x27;s e da Temakeria, Vida de Ogro aos sábados, TikTok e 2 disparos de WhatsApp por semana <span class="st st-ok">fechado</span></span></div></div>
+</section>
 </div></div>
+
+<!-- ================= ALLINE ================= -->
+<section class="alline" id="alline"><div class="wrap sec" style="padding-bottom:56px">
+<div class="eyebrow" style="color:var(--mute)">Pro calendário unificado no Data</div>
+<h2>Calendário pra Alline</h2>
+<p class="sub">Uma tabela por marca, com o tipo (venda ou marketing) e o canal. O botão copia a tabela pra colar direto na planilha.</p>
+<div class="legend"><span><span class="ty ty-v">Venda</span> ação de venda no canal</span><span><span class="ty ty-m">Marketing</span> conteúdo, tráfego, influs e eventos</span><span><span class="st st-ok">fechado</span> <span class="st st-wip">em fechamento</span> <span class="st st-tbd">a confirmar</span> <span class="st st-prop">proposta</span></span></div>
+<h3><i style="background:#000"></i>Øliver's</h3><div class="tblwrap"><table class="cal" data-brand="olv"><thead><tr><th>Data</th><th>Ação</th><th>Tipo</th><th>Canal</th><th>Status</th></tr></thead><tbody><tr><td class="d">01 a 31/12</td><td>Pizza de Rabanada no cardápio</td><td><span class="ty ty-v">Venda</span></td><td>Todos os canais</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">01 a 31/12</td><td>Tráfego da Rabanada: topo, meio e fundo</td><td><span class="ty ty-m">Marketing</span></td><td>Meta Ads</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">até 05/12</td><td>Fim da ação com o Gatola da Cartola</td><td><span class="ty ty-m">Marketing</span></td><td>Cardápio e redes</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">06/12</td><td>Collab Nat Bianchi: stories do delivery de Copacabana</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">07, 08 e 10/12</td><td>Collabs da Rabanada com influenciadoras (influ, Deborah e Roberta)</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">dezembro</td><td>Zona Sul 360 em Copacabana: 10 permutas nos stories e 3 pagos no feed, academias, escolas e universidades</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram e local</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">até 08/12</td><td>Banner de Natal com a Coca-Cola no topo do cardápio próprio</td><td><span class="ty ty-v">Venda</span></td><td>Cardápio próprio</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">a partir de 10/12</td><td>Combos de Natal com Coca-Cola 2L, dois com Pizza de Rabanada (categoria Especial de Natal Øliver&#x27;s + Coca-Cola)</td><td><span class="ty ty-v">Venda</span></td><td>Delivery</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">10/12</td><td>Carrossel do Natal com a Coca-Cola no feed</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-tbd">a confirmar</span></td></tr><tr><td class="d">10 a 25/12</td><td>Natal Coca-Cola: 10 influenciadores</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">10/12</td><td>Piratininga: tráfego de topo e aquecimento</td><td><span class="ty ty-m">Marketing</span></td><td>Meta Ads</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">14 a 25/12</td><td>Christmas Ticket nos pedidos: cupom NATALOLVCOCA pro próximo pedido (cardápio próprio, 1 uso por CPF, até 15/01), 45 Mega Premiados</td><td><span class="ty ty-v">Venda</span></td><td>Delivery</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">14/12</td><td>Piratininga: 10 influenciadores validados pela franqueada</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">16/12</td><td>Niterói 3 anos: cupom de 16 a 23/12</td><td><span class="ty ty-v">Venda</span></td><td>Delivery e à la carte</td><td><span class="st st-tbd">a confirmar</span></td></tr><tr><td class="d">17/12</td><td>Copacabana 2 anos: cupom de 17 a 23/12</td><td><span class="ty ty-v">Venda</span></td><td>Delivery</td><td><span class="st st-tbd">a confirmar</span></td></tr><tr><td class="d">16 e 17/12</td><td>Top 3 clientes de cada loja ganham uma Pizza de Rabanada</td><td><span class="ty ty-m">Marketing</span></td><td>CRM</td><td><span class="st st-tbd">a confirmar</span></td></tr><tr><td class="d">19/12</td><td>Save the Date de Piratininga</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">20/12</td><td>Reservas abertas do Réveillon Araruama no feed</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">21/12</td><td>Horários das lojas no fim de ano</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram, Google e canais</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">24/12</td><td>Lojas fechadas · Piratininga: LP de cadastro e tráfego</td><td><span class="ty ty-v">Venda</span></td><td>Todos os canais</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">25/12</td><td>Natal · fim do Natal com a Coca-Cola</td><td><span class="ty ty-v">Venda</span></td><td>Delivery</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">28/12</td><td>Resultado do Engajado do Mês de Natal</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">31/12</td><td>Réveillon Øliver&#x27;s Araruama, com reserva · lojas fechadas</td><td><span class="ty ty-v">Venda</span></td><td>Salão Araruama</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">31/12</td><td>Øliver&#x27;s Sushi: display com QR no Réveillon pra cadastro</td><td><span class="ty ty-m">Marketing</span></td><td>Salão Araruama</td><td><span class="st st-tbd">a confirmar</span></td></tr><tr><td class="d">07 e 08/01</td><td>Soft open e inauguração de Piratininga · cupom OLVPIRATININGA no digital</td><td><span class="ty ty-v">Venda</span></td><td>Salão e delivery</td><td><span class="st st-ok">fechado</span></td></tr></tbody></table></div><button class="copy" type="button" data-brand="olv">Copiar pra planilha</button>
+<h3><i style="background:#EA8C3F"></i>Temakeria · parcial, aguardando o Emeric</h3><div class="tblwrap"><table class="cal" data-brand="tmk"><thead><tr><th>Data</th><th>Ação</th><th>Tipo</th><th>Canal</th><th>Status</th></tr></thead><tbody><tr><td class="d">01 a 31/12</td><td>SushiTone no cardápio (Araruama e São Gonçalo)</td><td><span class="ty ty-v">Venda</span></td><td>Todos os canais</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">a partir de 06/12</td><td>São Gonçalo abre aos domingos (Google, iFood, 99 e cardápio atualizados)</td><td><span class="ty ty-v">Venda</span></td><td>Todos os canais</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">dezembro</td><td>Barcos pra casal, de 40 a 50 peças</td><td><span class="ty ty-v">Venda</span></td><td>a confirmar</td><td><span class="st st-wait">aguardando Emeric</span></td></tr><tr><td class="d">dezembro</td><td>Tráfego de Araruama com os criativos que mais venderam na Black</td><td><span class="ty ty-m">Marketing</span></td><td>Meta Ads</td><td><span class="st st-wait">aguardando Emeric</span></td></tr><tr><td class="d">24 e 31/12</td><td>Lojas fechadas · 25/12 e 01/01 a confirmar</td><td><span class="ty ty-v">Venda</span></td><td>Todos os canais</td><td><span class="st st-tbd">a confirmar</span></td></tr></tbody></table></div><button class="copy" type="button" data-brand="tmk">Copiar pra planilha</button>
+<h3><i style="background:#B22222"></i>Ogro Steaks</h3><div class="tblwrap"><table class="cal" data-brand="ogr"><thead><tr><th>Data</th><th>Ação</th><th>Tipo</th><th>Canal</th><th>Status</th></tr></thead><tbody><tr><td class="d">01 a 31/12</td><td>Ogro Bells no ar, banner nas 14 lojas</td><td><span class="ty ty-v">Venda</span></td><td>Cardápio Digital</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">03/12</td><td>8 influenciadores de SG recebem, cada um com cupom próprio (nome + 10)</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">04/12</td><td>Inauguração da Ogro São Gonçalo + giveaway · cupons OGROSG (20%), OGRO10 (impressos) e MCMANIS (LP)</td><td><span class="ty ty-v">Venda</span></td><td>Salão e delivery SG</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">04 a 17/12</td><td>Tráfego pós-inauguração de SG: LP e Cardápio Digital</td><td><span class="ty ty-m">Marketing</span></td><td>Meta Ads</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">até 07/12</td><td>Zona Sul 360 em Copacabana, junto com a Øliver&#x27;s</td><td><span class="ty ty-m">Marketing</span></td><td>Meta Ads e Instagram</td><td><span class="st st-wip">em fechamento</span></td></tr><tr><td class="d">2ª semana</td><td>Gravação com Jimmy e Igor (dezembro, janeiro e especial de Natal)</td><td><span class="ty ty-m">Marketing</span></td><td>Conteúdo</td><td><span class="st st-tbd">a confirmar</span></td></tr><tr><td class="d">10 a 31/12</td><td>Farm Frites: Ogro Bells + batata (proposta A, B ou C) + funil de anúncios nas 14 lojas</td><td><span class="ty ty-v">Venda</span></td><td>Delivery</td><td><span class="st st-prop">proposta</span></td></tr><tr><td class="d">a partir de 10/12</td><td>Christmas Ticket NATALOGRO: cupom de R$ 30 ou R$ 50 pro próximo pedido, até acabar</td><td><span class="ty ty-v">Venda</span></td><td>Delivery</td><td><span class="st st-prop">proposta</span></td></tr><tr><td class="d">10 a 12/12</td><td>Kit de Natal pros influenciadores, com Bells e batata</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-prop">proposta</span></td></tr><tr><td class="d">10 a 20/12</td><td>O Sino do Ogro: stories todo dia com o número de presentes</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-prop">proposta</span></td></tr><tr><td class="d">10 a 23/12</td><td>Natal da Firma: pedido de 5 burgers ou mais em Copacabana e Botafogo leva batata família</td><td><span class="ty ty-v">Venda</span></td><td>Delivery Zona Sul</td><td><span class="st st-prop">proposta</span></td></tr><tr><td class="d">11 a 23/12</td><td>Amigo Ogro: 20 histórias escolhidas, entrega de 21 a 23/12</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-prop">proposta</span></td></tr><tr><td class="d">16, 19 e 24/12</td><td>Cultura pop na véspera (Vingadores, Duna, série de bruxos)</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">25/12</td><td>Natal · Já deu por 2026</td><td><span class="ty ty-m">Marketing</span></td><td>Instagram</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">26 a 28/12</td><td>SEMPASSAS: 10% pra quem cansou da sobra da ceia</td><td><span class="ty ty-v">Venda</span></td><td>Delivery</td><td><span class="st st-ok">fechado</span></td></tr><tr><td class="d">dezembro</td><td>Panfleto nos pedidos da Øliver&#x27;s e da Temakeria, Vida de Ogro aos sábados, TikTok e 2 disparos de WhatsApp por semana</td><td><span class="ty ty-m">Marketing</span></td><td>Redes e WhatsApp</td><td><span class="st st-ok">fechado</span></td></tr></tbody></table></div><button class="copy" type="button" data-brand="ogr">Copiar pra planilha</button>
+</div></section>
 
 <!-- ================= REDE ================= -->
 <section class="rede" id="rede"><div class="wrap sec" style="padding-bottom:56px">
@@ -273,6 +319,13 @@ footer{background:#000;color:#8a847b;font-size:13px;padding-block:28px 40px;bord
 </div>
 </div></section>
 
-<footer><div class="wrap">Marketing Grupo ROB · dezembro de 2026 · estrutura em construção: os campos entre colchetes e as caixas tracejadas são preenchidos pelos analistas até sex 04/12.</div></footer>
+<footer><div class="wrap">Marketing Grupo ROB · dezembro de 2026 · fontes: link de dezembro da Øliver's (Duda, atualizado em 04/12), caderno de dezembro da Ogro (Victor), relatório de novembro de 01/12 e reunião de marketing de 02/12.</div></footer>
+<script>
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const t=document.querySelector('table.cal[data-brand="'+b.dataset.brand+'"]');
+  const rows=[...t.querySelectorAll('tr')].map(r=>[...r.children].map(c=>c.innerText.trim()).join('\t')).join('\n');
+  try{await navigator.clipboard.writeText(rows);b.textContent='Copiado';b.classList.add('done');setTimeout(()=>{b.textContent='Copiar pra planilha';b.classList.remove('done')},1800)}catch(e){b.textContent='Selecione a tabela e copie'}
+}));
+</script>
 </body>
 </html>
