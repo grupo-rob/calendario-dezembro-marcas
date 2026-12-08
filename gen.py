@@ -310,6 +310,7 @@ html_out = f"""<!doctype html>
 <div class="eyebrow">Marketing Grupo ROB · semanal do ROB · 08/12/2026</div>
 <h1>Dezembro<br><i>das marcas.</i></h1>
 <p>Primeiro, o que novembro entregou no tráfego. Depois, a campanha de dezembro de cada marca: o nome, a narrativa e tudo o que pendura nela, com data. No fim, o calendário separado por marca pro calendário unificado da Alline.</p>
+<a class="resumo" href="https://dev-seven7.github.io/novembro-parcial-marcas/resumo/" target="_blank" rel="noopener"><b>Novembro em 2 minutos</b> · resumo das marcas, tráfego e campanhas →</a>
 <div class="facts">
 <div><b>01/12</b>Rabanada, SushiTone e Ogro Bells no cardápio</div>
 <div><b>04/12</b>Inauguração da Ogro São Gonçalo</div>
