@@ -263,6 +263,7 @@ table.cal td.d{font-weight:800;white-space:nowrap}
 .dgrid b{display:block;font:400 22px 'Baskervville',serif;margin-bottom:4px}
 .dgrid span{font-size:14px;color:#cfc9c0}
 .prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,480px));gap:18px;margin-top:18px}.prods figure{margin:0;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}.prods img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}.prods img.fit{object-fit:contain;background:#7d1a24}.prods figcaption{padding:12px 14px;font-size:14px;line-height:1.4}.prods figcaption b{display:block;font-size:15px}
+.prods figure.combo{grid-column:span 2;max-width:760px}.combo .stage{position:relative;background:#fff}.combo .stage>img{aspect-ratio:4/3;object-fit:contain}.combo .stage img.tk{position:absolute;right:4%;bottom:6%;width:52%;aspect-ratio:auto;height:auto;object-fit:initial;border-radius:6px;transform:rotate(-5deg);box-shadow:0 14px 30px rgba(0,0,0,.45)}@media(max-width:640px){.prods figure.combo{grid-column:auto}}
 .tkimgs{display:grid;gap:10px;margin-top:14px}.tkimgs img{display:block;width:100%;border-radius:8px}
 .dgrid>div{border-left-width:5px}.dgrid .d-ogr{border-left-color:#B22222}.dgrid .d-olv{border-left-color:#fff}.dgrid .d-all{border-left-color:#555}
 .tgs{margin:0 0 8px;display:flex;gap:6px;flex-wrap:wrap}.tg{font:700 10px/1 "Geist",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:999px;font-style:normal}
@@ -351,8 +352,7 @@ html_out = f"""<!doctype html>
 <div class="olv-body"><div class="wrap">
 <section class="sec"><h2>Produto e ticket de Natal</h2><p class="sub">O que vai pra mesa e o que vai dentro do pedido.</p>
 <div class="prods">
-<figure><img src="img/pizza-rabanada.jpg" alt="Pizza de Rabanada" loading="lazy"><figcaption><b>Pizza de Rabanada</b>No cardápio de 01 a 31/12, todos os canais.</figcaption></figure>
-<figure><img class="fit" src="img/christmas-ticket-olv.jpg" alt="Christmas Ticket Øliver's e Coca-Cola" loading="lazy"><figcaption><b>Christmas Ticket com a Coca-Cola</b>Dentro dos pedidos de 14 a 25/12, cupom NATALOLVCOCA pro próximo pedido.</figcaption></figure>
+<figure class="combo"><div class="stage"><img src="img/pizza-rabanada.jpg" alt="Pizza de Rabanada" loading="lazy"><img class="tk" src="img/christmas-ticket-olv.jpg" alt="Christmas Ticket Øliver's e Coca-Cola" loading="lazy"></div><figcaption><b>Pizza de Rabanada + Christmas Ticket com a Coca-Cola</b>Rabanada no cardápio de 01 a 31/12, todos os canais. O ticket vai dentro dos pedidos de 14 a 25/12, com o cupom NATALOLVCOCA pro próximo pedido.</figcaption></figure>
 </div></section>
 <section class="sec"><h2>Arco narrativo</h2><p class="sub">Três momentos de mesa, da mesa que abre até a mesa da virada.</p>
 <div class="arc">
