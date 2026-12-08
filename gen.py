@@ -62,7 +62,7 @@ CAL_OGR = [
  ["04/12 a 17/01", "Tráfego pós-inauguração de SG: LP e Cardápio Digital", "Marketing", "Meta Ads", "ok"],
  ["dezembro", "Campanha 360 Zona Sul pra loja de Copacabana, que teve baixa de faturamento, junto com a Øliver's", "Marketing", "Meta Ads e Instagram", "wip"],
  ["10 a 31/12", "Farm Frites: Ogro Bells + batata, caminho A ou B (a confirmar)", "Venda", "Delivery", "tbd"],
- ["a partir de 14/12", "Christmas Ticket NATALOGRO: cupom de R$ 30 ou R$ 50 pro próximo pedido, tiragem limitada de 500 a 1.000, independente da Farm Frites (margem a confirmar com a Alline)", "Venda", "Delivery", "tbd"],
+ ["a partir de 14/12", "Christmas Ticket NATALOGRO: cupom de R$ 30 ou R$ 50 pro próximo pedido, tiragem limitada de 1.000 (R$ 360), independente da Farm Frites (margem a confirmar com a Alline)", "Venda", "Delivery", "tbd"],
  ["10 a 12/12", "Envio do combo Ogro Bells pros influenciadores (a confirmar)", "Marketing", "Instagram", "tbd"],
  ["10 a 23/12", "Natal da Firma: combo pra pedidos de grupo, 5 burgers ou mais, em Copacabana e Botafogo leva batata família, cupom complementar se for o caso (a confirmar depois da reunião de 08/12)", "Venda", "Delivery Zona Sul", "tbd"],
  ["10 a 23/12", "Meta Ads nas regiões em atenção: Copacabana, Macaé, Araruama e Ilha, que não bateram a meta de novembro (proposta)", "Marketing", "Meta Ads", "prop"],
@@ -262,6 +262,7 @@ table.cal td.d{font-weight:800;white-space:nowrap}
 .dgrid div{border:1px solid #2a2a2a;border-radius:14px;padding:14px 16px}
 .dgrid b{display:block;font:400 22px 'Baskervville',serif;margin-bottom:4px}
 .dgrid span{font-size:14px;color:#cfc9c0}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,480px));gap:18px;margin-top:18px}.prods figure{margin:0;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}.prods img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}.prods img.fit{object-fit:contain;background:#7d1a24}.prods figcaption{padding:12px 14px;font-size:14px;line-height:1.4}.prods figcaption b{display:block;font-size:15px}
 .dgrid>div{border-left-width:5px}.dgrid .d-ogr{border-left-color:#B22222}.dgrid .d-olv{border-left-color:#fff}.dgrid .d-all{border-left-color:#555}
 .tgs{margin:0 0 8px;display:flex;gap:6px;flex-wrap:wrap}.tg{font:700 10px/1 "Geist",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:999px;font-style:normal}
 .tg.b-olv{background:#fff;color:#000}.tg.b-ogr{background:#B22222;color:#fff}.tg.b-tmk{background:#EA8C3F;color:#1A1A1A}.tg.b-rob{background:#3a3a3a;color:#fff}
@@ -347,6 +348,11 @@ html_out = f"""<!doctype html>
 </div></section>
 
 <div class="olv-body"><div class="wrap">
+<section class="sec"><h2>Produto e ticket de Natal</h2><p class="sub">O que vai pra mesa e o que vai dentro do pedido.</p>
+<div class="prods">
+<figure><img src="img/pizza-rabanada.jpg" alt="Pizza de Rabanada" loading="lazy"><figcaption><b>Pizza de Rabanada</b>No cardápio de 01 a 31/12, todos os canais.</figcaption></figure>
+<figure><img class="fit" src="img/christmas-ticket-olv.jpg" alt="Christmas Ticket Øliver's e Coca-Cola" loading="lazy"><figcaption><b>Christmas Ticket com a Coca-Cola</b>Dentro dos pedidos de 14 a 25/12, cupom NATALOLVCOCA pro próximo pedido.</figcaption></figure>
+</div></section>
 <section class="sec"><h2>Arco narrativo</h2><p class="sub">Três momentos de mesa, da mesa que abre até a mesa da virada.</p>
 <div class="arc">
 <div class="card"><div class="when">Ato 1 · 01 a 13/12</div><h4>A mesa abre</h4><p><i>"Voltou a pizza que você espera o ano todo."</i></p>{ul(['Lançamento da Rabanada e influs','Retrospectiva "Nossas faixas de 2026"','Engajado do Mês de Natal','Zona Sul 360 em Copacabana'])}</div>
@@ -388,6 +394,10 @@ html_out = f"""<!doctype html>
 <div class="owner">Analista: Emeric · revisão: Manu · nome de trabalho, a Manu valida · <a href="https://dev-seven7.github.io/tmk-painel/dezembro-26/" target="_blank" rel="noopener">link completo da marca →</a></div>
 </div>
 <div class="wrap">
+<section class="sec"><h2>Produto de <em>Natal</em></h2><p class="sub">A novidade do mês nas duas lojas.</p>
+<div class="prods">
+<figure><img src="img/sushitone.jpg" alt="Mini SushiTone" loading="lazy"><figcaption><b>Mini SushiTone</b>R$ 31,90, a partir de 04/12, em São Gonçalo e Araruama.</figcaption></figure>
+</div></section>
 <section class="sec"><h2>Arco <em>narrativo</em></h2><p class="sub">Uma história só: da novidade na mesa até a primeira refeição de 2027.</p>
 <div class="arc">
 <div class="card"><div class="when">Ato 1 · 01 a 13/12</div><h4>A novidade chegou</h4><p><i>"O Mini SushiTone chegou."</i></p>{ul(['Mini SushiTone no cardápio das duas lojas (04/12)','Influenciadores recebendo e falando da novidade','SG aberta aos domingos + comunicação atualizada no Instagram e no Google','Conteúdos pra aumento de alcance e engajamento','Collabs De SG pro Mundo e Nit Dicas'])}</div>
@@ -417,6 +427,10 @@ html_out = f"""<!doctype html>
 </div></section>
 
 <div class="ogr-body"><div class="wrap">
+<section class="sec"><h2>Produto de Natal</h2><p class="sub">O presente do mês nas 14 lojas.</p>
+<div class="prods">
+<figure><img src="img/ogro-bells.jpg" alt="Ogro Bells" loading="lazy"><figcaption><b>Ogro Bells</b>No ar de 01 a 31/12, com banner nas 14 lojas.</figcaption></figure>
+</div></section>
 <section class="sec"><h2>O mês em três atos</h2><p class="sub">Do presente que chega até a virada.</p>
 <div class="arc">
 <div class="card"><div class="when">01 a 06/12</div><h4>Chegou o presente</h4><p>Ogro Bells no ar nas 14 lojas. São Gonçalo inaugura em 04/12.</p></div>
@@ -440,7 +454,7 @@ html_out = f"""<!doctype html>
 
 <section class="sec"><h2>O que pendura na campanha</h2><p class="sub">Cupons, ações e influenciadores do mês.</p>
 <div class="grid">
-<div class="card hl"><div class="when">Cupom · a partir de 14/12</div><h4>Christmas Ticket do Ogro</h4>{ul(['Cartão de Natal dentro do pedido, com cupom NATALOGRO pro próximo pedido','R$ 30 ou R$ 50, pedido mínimo e validade com a Alline','Tiragem limitada de 500, 700 ou 1.000 cartões, pra gerar escassez e desejo de pedir no Natal','Base do orçamento: 500 cartões em 10 × 18 cm, R$ 290','Divididos pelo peso de cada loja nos pedidos','Começa em 14/12, com tempo pra imprimir e distribuir nas 14 lojas','A definir com a operação: como os tickets chegam nas unidades e com quem falar','Se fechar com a Farm Frites, o ticket é assinado por ela, como o da '+OLVN+' com a Coca-Cola'])}</div>
+<div class="card hl"><div class="when">Cupom · a partir de 14/12</div><h4>Christmas Ticket do Ogro</h4>{ul(['Cartão de Natal dentro do pedido, com cupom NATALOGRO pro próximo pedido','R$ 30 ou R$ 50, pedido mínimo e validade com a Alline','Tiragem limitada de 1.000 cartões, pra gerar escassez e desejo de pedir no Natal','1.000 cartões em 10 × 18 cm: R$ 360','Divididos pelo peso de cada loja nos pedidos','Começa em 14/12, com tempo pra imprimir e distribuir nas 14 lojas','A definir com a operação: como os tickets chegam nas unidades e com quem falar','Se fechar com a Farm Frites, o ticket é assinado por ela, como o da '+OLVN+' com a Coca-Cola'])}</div>
 <div class="card"><div class="when">Cupons</div><h4>Do mês</h4>{ul(['OGROSG · 20% em SG','OGRO10 · impressos de SG','MCMANIS · LP de SG','Nome + 10 · influs de SG','SEMPASSAS · 26 a 28/12','Teto de 10%, cupom nunca no vídeo'])}</div>
 <div class="card"><div class="when">Ações · 10 a 23/12</div><h4>Pra o público entrar</h4>{ul(['<b>Amigo Ogro</b> (11 a 23/12): o público marca nos comentários quem merece um Ogro de Natal e conta por quê; o Jimmy escolhe 20 histórias e o presente chega na porta do amigo (proposta)','<b>Natal da Firma</b> (10 a 23/12): proposta de ativação de oferta no cardápio, a aprovar com a Alline. Combo especial pra pedidos de grupo, com 5 burgers ou mais, em Copacabana e Botafogo, leva batata família. Estratégia pra elevar o ticket onde novembro ficou abaixo da meta','Se for o caso, um cupom como complemento da campanha','<b>Anúncios pra pedidos de grupo:</b> criativos e conteúdos em ads pras confraternizações de fim de ano, o Réveillon e o pós-trabalho com a galera'])}</div>
 <div class="card"><div class="when">Influenciadores</div><h4>SG, Bells e Natal</h4>{ul(['10 influenciadores na campanha da Ogro SG (ainda recebendo)','Influenciadores pra divulgação do Ogro Bells','Influenciadores pra divulgação da campanha de Natal, com o ticket e a Farm Frites (proposta)'])}</div>
@@ -457,7 +471,7 @@ html_out = f"""<!doctype html>
 <h2>Pra decidir</h2>
 <div class="dgrid">
 <div class="d-ogr"><p class="tgs"><i class="tg b-ogr">Ogro</i></p><b>Farm Frites</b><span>Caminho A (batata de presente) ou B (combo de Natal). Depende de a verba vir em produto ou em dinheiro. O Christmas Ticket roda com ou sem eles.</span></div>
-<div class="d-ogr"><p class="tgs"><i class="tg b-ogr">Ogro</i></p><b>Tickets da Ogro</b><span>Tiragem (500, 700 ou 1.000) e como chegam às 14 unidades: com quem falar na operação.</span></div>
+<div class="d-ogr"><p class="tgs"><i class="tg b-ogr">Ogro</i></p><b>Tickets da Ogro</b><span>Tiragem fechada: 1.000 cartões por R$ 360. Falta definir como chegam às 14 unidades: com quem falar na operação.</span></div>
 <div class="d-ogr"><p class="tgs"><i class="tg b-ogr">Ogro</i></p><b>Natal da Firma</b><span>Aprovar com a Alline o combo pra pedidos de grupo em Copacabana e Botafogo e, se for o caso, um cupom como complemento.</span></div>
 <div class="d-ogr"><p class="tgs"><i class="tg b-ogr">Ogro</i></p><b>Regiões em atenção</b><span>Proposta de R$ 1.680 em Meta Ads de 10 a 23/12, fora dos R$ 9.000: R$ 40/dia em Copacabana, R$ 30 em Macaé, R$ 30 em Araruama e R$ 20 na Ilha. Antes de ligar: corrigir o horário de Copacabana e Botafogo no site, tirar o Halloween da vitrine do Cardápio Digital e ter o ok de cada loja sobre quantos pedidos aguenta.</span></div>
 <div class="d-olv"><p class="tgs"><i class="tg b-olv">Øliver&#39;s</i></p><b>Réveillon Araruama</b><span>Precificação do ingresso (R$ 200 a R$ 300) e custo por pessoa da operação.</span></div>
