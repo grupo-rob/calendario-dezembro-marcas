@@ -1,0 +1,100 @@
+:root{--ink:#111;--paper:#F4F2EE;--rule:#DDD8D0;--mute:#6E675E;--maxw:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:15.5px/1.6 'Geist',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%}a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:16px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:#000;border-bottom:1px solid #222}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;height:52px;align-items:center;scrollbar-width:none}
+.nav a{flex:none;text-decoration:none;color:#ddd;font:600 13px 'Geist',sans-serif;padding:7px 14px;border:1px solid #333;border-radius:999px}
+.nav a:hover{border-color:#fff;color:#fff}
+/* capa */
+.cover{background:#000;color:#F7F7F7}
+.cover .wrap{padding-block:64px 56px}
+.logos{display:flex;align-items:center;gap:clamp(20px,5vw,48px);flex-wrap:wrap;margin-bottom:40px}
+.logos img{height:clamp(64px,10vw,96px);width:auto}.logos img.ogr{height:clamp(30px,5vw,48px)}
+.eyebrow{font:600 12px 'Geist',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9a948c}
+.cover h1{font:400 clamp(46px,9vw,104px)/.95 'Baskervville',serif;letter-spacing:-.02em;margin:14px 0 18px}
+.cover h1 i{color:#bdb6ab}
+.cover p{max-width:60ch;color:#cfc9c0;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:36px}
+.facts div{border:1px solid #2a2a2a;border-radius:14px;padding:14px 16px;font-size:14px;color:#cfc9c0}
+.facts b{display:block;font:400 30px/1.1 'Baskervville',serif;color:#fff}
+/* genérico */
+.sec{padding-block:48px 8px}
+.sec h2{margin:0 0 6px;line-height:1.05}
+.sub{margin:0 0 20px;opacity:.75;font-size:14.5px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.todo{border:2px dashed currentColor;border-radius:14px;padding:18px 20px;opacity:.85}
+.todo .k{font:800 11px 'Geist',sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.todo p{margin:6px 0 0;opacity:.8}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.card{border-radius:14px;padding:18px 20px}
+.card h4{margin:0 0 4px;line-height:1.15}
+.card .when{font:800 11.5px 'Geist',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:3px 0}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:10px}
+.tl .it{display:grid;grid-template-columns:112px 1fr;gap:12px;border-radius:12px;padding:12px 16px;align-items:baseline}
+.tl .dt{font-weight:800}
+@media (max-width:520px){.tl .it{grid-template-columns:1fr;gap:2px}}
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
+.refs div{aspect-ratio:4/5;border:2px dashed currentColor;border-radius:12px;display:grid;place-items:center;text-align:center;font-size:13px;opacity:.6;padding:10px}
+.brandhead{padding-block:64px 48px;position:relative;overflow:hidden}
+.brandhead .tag{font:800 12px 'Geist',sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.brandhead img{height:clamp(80px,12vw,120px);width:auto;display:block;margin-bottom:24px}
+.brandhead .owner{margin-top:18px;font-size:14px;opacity:.8}
+
+/* ØLIVER'S · preto e branco */
+.olv{background:#000;color:#F7F7F7}
+.olv .brandhead h2{font:400 clamp(44px,8vw,92px)/.95 'Baskervville',serif;margin:10px 0 14px}
+.olv .brandhead h2 i{color:#bdb6ab}
+.olv-body{background:#F7F7F7;color:#000}
+.olv-body h2{font:400 clamp(30px,4.5vw,44px) 'Baskervville',serif}
+.olv-body .card{background:#fff;border:1px solid #000}
+.olv-body .card h4{font:400 24px 'Baskervville',serif}
+.olv-body .card .when{color:#603F2E}
+.olv-body .card.hl{background:#000;color:#F7F7F7}.olv-body .card.hl .when{color:#d9cbbd}
+.olv-body .tl .it{background:#fff;border:1px solid #000}
+.olv-body .tl .dt{font:400 19px 'Baskervville',serif}
+
+/* TEMAKERIA · manual de marca (fundo #1A1A1A, laranja #EA8C3F, queimado #BB3E12, Montserrat + Italiana) */
+.tmk{background:#1A1A1A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cg fill='%23202020'%3E%3Cpath d='M10 80a70 70 0 0 1 140 0z'/%3E%3Cpath d='M-70 160a70 70 0 0 1 140 0z'/%3E%3Cpath d='M90 160a70 70 0 0 1 140 0z'/%3E%3C/g%3E%3C/svg%3E") 0 0/160px 160px;color:#fff;font-family:'Montserrat',sans-serif}
+.tmk .brandhead h2{font:900 clamp(44px,8vw,96px)/.95 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:-.02em;margin:10px 0 14px}
+.tmk .brandhead h2 span{color:#EA8C3F}
+.tmk .brandhead .n2{font:600 clamp(20px,2.6vw,28px)/1.25 'Montserrat',sans-serif;margin:0 0 16px}
+.tmk .brandhead .pill{display:inline-block;background:#EA8C3F;color:#1A1A1A;font:800 15px/1 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:12px 20px;border-radius:999px;margin:0 0 18px}
+.tmk .brandhead .tag{color:#EA8C3F}
+.tmk h2{font:900 clamp(26px,4vw,40px)/1 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.tmk h2 em{font-style:normal;color:#EA8C3F}
+.tmk .card{background:#242424;border:1px solid #333}
+.tmk .card h4{font:900 19px 'Montserrat',sans-serif;text-transform:uppercase}
+.tmk .card .when{color:#EA8C3F}
+.tmk .card.hl{background:#EA8C3F;color:#1A1A1A;border-color:#EA8C3F}.tmk .card.hl .when{color:#1A1A1A}
+.tmk .tl .it{background:#242424;border-left:4px solid #EA8C3F}
+.tmk .tl .dt{color:#EA8C3F}
+.tmk .todo{color:#EA8C3F}
+.tmk .refs div{color:#EA8C3F}
+
+/* OGRO STEAKS · preto quente, vermelho como preenchimento, off-white, Anton + Archivo */
+.ogr{background:#141312;color:#EBE8E5;font-family:'Archivo',sans-serif}
+.ogr .brandhead h2{font:400 clamp(52px,10vw,120px)/.9 'Anton',sans-serif;text-transform:uppercase;margin:10px 0 14px;letter-spacing:.01em}
+.ogr .brandhead h2 span{background:#B22222;color:#fff;padding:0 .12em}
+.ogr .brandhead .tag{color:#C4A46C}
+.ogr .hand{font-family:'Permanent Marker',cursive;color:#C4A46C;font-size:22px}
+.ogr-body{background:#EBE8E5;color:#1A1A1A;font-family:'Archivo',sans-serif}
+.ogr-body h2{font:400 clamp(32px,5vw,52px) 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.ogr-body .card{background:#fff;border:2px solid #1A1A1A}
+.ogr-body .card h4{font:400 24px 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.ogr-body .card .when{color:#8B1A1A}
+.ogr-body .card.hl{background:#B22222;color:#fff;border-color:#B22222}.ogr-body .card.hl .when{color:#fff}
+.ogr-body .tl .it{background:#fff;border-left:6px solid #B22222}
+.ogr-body .tl .dt{font:400 20px 'Anton',sans-serif;color:#8B1A1A}
+.ogr-body .todo{color:#8B1A1A}
+
+/* rede */
+.rede{background:#000;color:#F7F7F7}
+.rede h2{font:400 clamp(30px,4.5vw,44px) 'Baskervville',serif}
+.rede .tl .it{border:1px solid #2a2a2a}
+.rede .tl .dt{font:400 19px 'Baskervville',serif}
+footer{background:#000;color:#8a847b;font-size:13px;padding-block:28px 40px;border-top:1px solid #222}
