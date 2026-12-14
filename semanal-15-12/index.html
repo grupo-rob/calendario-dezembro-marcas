@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Semanal 15/12 · Marketing Grupo ROB</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=Baskervville:ital@0;1&family=Geist:wght@400;600;700;800&family=Italiana&family=Montserrat:wght@400;500;600;800;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--paper:#F4F2EE;--rule:#DDD8D0;--mute:#6E675E;--maxw:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:15.5px/1.6 'Geist',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%}a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:16px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:#000;border-bottom:1px solid #222}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;height:52px;align-items:center;scrollbar-width:none}
+.nav a{flex:none;text-decoration:none;color:#ddd;font:600 13px 'Geist',sans-serif;padding:7px 14px;border:1px solid #333;border-radius:999px}
+.nav a:hover{border-color:#fff;color:#fff}
+/* capa */
+.cover{background:#000;color:#F7F7F7}
+.cover .wrap{padding-block:64px 56px}
+.logos{display:flex;align-items:center;gap:clamp(20px,5vw,48px);flex-wrap:wrap;margin-bottom:40px}
+.logos img{height:clamp(64px,10vw,96px);width:auto}.logos img.ogr{height:clamp(30px,5vw,48px)}
+.eyebrow{font:600 12px 'Geist',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9a948c}
+.cover h1{font:400 clamp(46px,9vw,104px)/.95 'Baskervville',serif;letter-spacing:-.02em;margin:14px 0 18px}
+.cover h1 i{color:#bdb6ab}
+.cover p{max-width:60ch;color:#cfc9c0;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:36px}
+.facts div{border:1px solid #2a2a2a;border-radius:14px;padding:14px 16px;font-size:14px;color:#cfc9c0}
+.facts b{display:block;font:400 30px/1.1 'Baskervville',serif;color:#fff}
+/* genérico */
+.sec{padding-block:48px 8px}
+.sec h2{margin:0 0 6px;line-height:1.05}
+.sub{margin:0 0 20px;opacity:.75;font-size:14.5px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.todo{border:2px dashed currentColor;border-radius:14px;padding:18px 20px;opacity:.85}
+.todo .k{font:800 11px 'Geist',sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.todo p{margin:6px 0 0;opacity:.8}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.card{border-radius:14px;padding:18px 20px}
+.card h4{margin:0 0 4px;line-height:1.15}
+.card .when{font:800 11.5px 'Geist',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:3px 0}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:10px}
+.tl .it{display:grid;grid-template-columns:112px 1fr;gap:12px;border-radius:12px;padding:12px 16px;align-items:baseline}
+.tl .dt{font-weight:800}
+@media (max-width:520px){.tl .it{grid-template-columns:1fr;gap:2px}}
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
+.refs div{aspect-ratio:4/5;border:2px dashed currentColor;border-radius:12px;display:grid;place-items:center;text-align:center;font-size:13px;opacity:.6;padding:10px}
+.brandhead{padding-block:64px 48px;position:relative;overflow:hidden}
+.brandhead .tag{font:800 12px 'Geist',sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.brandhead img{height:clamp(80px,12vw,120px);width:auto;display:block;margin-bottom:24px}
+.brandhead .owner{margin-top:18px;font-size:14px;opacity:.8}
+
+/* ØLIVER'S · preto e branco */
+.olv{background:#000;color:#F7F7F7}
+.olv .brandhead h2{font:400 clamp(44px,8vw,92px)/.95 'Baskervville',serif;margin:10px 0 14px}
+.olv .brandhead h2 i{color:#bdb6ab}
+.olv-body{background:#F7F7F7;color:#000}
+.olv-body h2{font:400 clamp(30px,4.5vw,44px) 'Baskervville',serif}
+.olv-body .card{background:#fff;border:1px solid #000}
+.olv-body .card h4{font:400 24px 'Baskervville',serif}
+.olv-body .card .when{color:#603F2E}
+.olv-body .card.hl{background:#000;color:#F7F7F7}.olv-body .card.hl .when{color:#d9cbbd}
+.olv-body .tl .it{background:#fff;border:1px solid #000}
+.olv-body .tl .dt{font:400 19px 'Baskervville',serif}
+
+/* TEMAKERIA · manual de marca (fundo #1A1A1A, laranja #EA8C3F, queimado #BB3E12, Montserrat + Italiana) */
+.tmk{background:#1A1A1A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cg fill='%23202020'%3E%3Cpath d='M10 80a70 70 0 0 1 140 0z'/%3E%3Cpath d='M-70 160a70 70 0 0 1 140 0z'/%3E%3Cpath d='M90 160a70 70 0 0 1 140 0z'/%3E%3C/g%3E%3C/svg%3E") 0 0/160px 160px;color:#fff;font-family:'Montserrat',sans-serif}
+.tmk .brandhead h2{font:900 clamp(44px,8vw,96px)/.95 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:-.02em;margin:10px 0 14px}
+.tmk .brandhead h2 span{color:#EA8C3F}
+.tmk .brandhead .n2{font:600 clamp(20px,2.6vw,28px)/1.25 'Montserrat',sans-serif;margin:0 0 16px}
+.tmk .brandhead .pill{display:inline-block;background:#EA8C3F;color:#1A1A1A;font:800 15px/1 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:12px 20px;border-radius:999px;margin:0 0 18px}
+.tmk .brandhead .tag{color:#EA8C3F}
+.tmk h2{font:900 clamp(26px,4vw,40px)/1 'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.tmk h2 em{font-style:normal;color:#EA8C3F}
+.tmk .card{background:#242424;border:1px solid #333}
+.tmk .card h4{font:900 19px 'Montserrat',sans-serif;text-transform:uppercase}
+.tmk .card .when{color:#EA8C3F}
+.tmk .card.hl{background:#EA8C3F;color:#1A1A1A;border-color:#EA8C3F}.tmk .card.hl .when{color:#1A1A1A}
+.tmk .tl .it{background:#242424;border-left:4px solid #EA8C3F}
+.tmk .tl .dt{color:#EA8C3F}
+.tmk .todo{color:#EA8C3F}
+.tmk .refs div{color:#EA8C3F}
+
+/* OGRO STEAKS · preto quente, vermelho como preenchimento, off-white, Anton + Archivo */
+.ogr{background:#141312;color:#EBE8E5;font-family:'Archivo',sans-serif}
+.ogr .brandhead h2{font:400 clamp(52px,10vw,120px)/.9 'Anton',sans-serif;text-transform:uppercase;margin:10px 0 14px;letter-spacing:.01em}
+.ogr .brandhead h2 span{background:#B22222;color:#fff;padding:0 .12em}
+.ogr .brandhead .tag{color:#C4A46C}
+.ogr .hand{font-family:'Permanent Marker',cursive;color:#C4A46C;font-size:22px}
+.ogr-body{background:#EBE8E5;color:#1A1A1A;font-family:'Archivo',sans-serif}
+.ogr-body h2{font:400 clamp(32px,5vw,52px) 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.ogr-body .card{background:#fff;border:2px solid #1A1A1A}
+.ogr-body .card h4{font:400 24px 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.ogr-body .card .when{color:#8B1A1A}
+.ogr-body .card.hl{background:#B22222;color:#fff;border-color:#B22222}.ogr-body .card.hl .when{color:#fff}
+.ogr-body .tl .it{background:#fff;border-left:6px solid #B22222}
+.ogr-body .tl .dt{font:400 20px 'Anton',sans-serif;color:#8B1A1A}
+.ogr-body .todo{color:#8B1A1A}
+
+/* rede */
+.rede{background:#000;color:#F7F7F7}
+.rede h2{font:400 clamp(30px,4.5vw,44px) 'Baskervville',serif}
+.rede .tl .it{border:1px solid #2a2a2a}
+.rede .tl .dt{font:400 19px 'Baskervville',serif}
+footer{background:#000;color:#8a847b;font-size:13px;padding-block:28px 40px;border-top:1px solid #222}
+
+
+/* status e tipo */
+.st{display:inline-block;font:700 10.5px/1 'Geist',sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;border-radius:999px;vertical-align:2px;white-space:nowrap;margin-left:4px}
+.st-ok{background:#1f6b3a;color:#fff}.st-wip{background:#b7791f;color:#fff}.st-tbd{background:#6E675E;color:#fff}.st-prop{background:#C4A46C;color:#1a1a1a}.st-wait{background:#EA8C3F;color:#1a1a1a}
+.ty{font:700 11px 'Geist',sans-serif;padding:3px 8px;border-radius:6px;white-space:nowrap}
+.ty-v{background:#111;color:#fff}.ty-m{background:#fff;color:#111;border:1px solid #111}
+/* resultados */
+.res{background:var(--paper);color:var(--ink)}
+.res h2{font:400 clamp(32px,5vw,52px)/1 'Baskervville',serif}
+.rcs{display:grid;gap:16px}
+.rc{background:#fff;border-radius:16px;padding:20px;border-top:8px solid #000}
+.rc.r-tmk{border-top-color:#EA8C3F}.rc.r-ogr{border-top-color:#B22222}
+.rc header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.rc h3{margin:0;font:400 26px 'Baskervville',serif}
+.rc.r-tmk h3{font:800 21px 'Montserrat',sans-serif}.rc.r-ogr h3{font:400 24px 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.rc header a{font-size:13px;color:var(--mute)}
+.kpis{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.kpi{background:var(--paper);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font:800 26px/1.1 'Geist',sans-serif;letter-spacing:-.02em}
+.kpi span{display:block;font-weight:600;font-size:13.5px}
+.kpi small{display:block;color:var(--mute);font-size:12.5px;line-height:1.4;margin-top:4px}
+.mini{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:10px;font-size:13.5px}
+.mini div{border:1px solid var(--rule);border-radius:12px;padding:10px 14px}
+.pts{margin-top:12px}.pts .k{font:800 11px 'Geist',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.pts ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+/* tabela Alline */
+.alline{background:#fff;color:#111}
+.alline h2{font:400 clamp(32px,5vw,52px)/1 'Baskervville',serif}
+.alline h3{margin:28px 0 10px;font:800 13px 'Geist',sans-serif;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.alline h3 i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.tblwrap{overflow-x:auto;border:1px solid var(--rule);border-radius:12px}
+table.cal{width:100%;border-collapse:collapse;font-size:13.5px;min-width:640px}
+table.cal th{text-align:left;font:700 11px 'Geist',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);background:var(--paper);padding:10px 12px}
+table.cal td{padding:9px 12px;border-top:1px solid var(--rule);vertical-align:top}
+table.cal td.d{font-weight:800;white-space:nowrap}
+.copy{margin-top:10px;font:600 13px 'Geist',sans-serif;padding:8px 14px;border-radius:999px;border:1px solid #111;background:#111;color:#fff;cursor:pointer}
+.copy.done{background:#1f6b3a;border-color:#1f6b3a}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--mute)}
+/* calendário único */
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+.b-olv{--c:#000}.b-ogr{--c:#B22222}.b-tmk{--c:#EA8C3F}
+.sw.b-olv,.sw.b-ogr,.sw.b-tmk{background:var(--c)}
+.legend.bl{margin-bottom:16px;font-size:13.5px;color:#111}
+.mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.mgrid .dow{font:700 11px 'Geist',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:4px 6px}
+.cell{min-height:96px;border:1px solid var(--rule);border-radius:10px;padding:6px;background:#fff;min-width:0}
+.cell.empty{border:0;background:none}
+.cell.closed{background:repeating-linear-gradient(135deg,#fff 0 8px,#f3f1ed 8px 16px)}
+.cell .n{font:400 18px 'Baskervville',serif;margin-bottom:4px}
+.ev{font-size:11.5px;line-height:1.3;border-left:4px solid var(--c);background:color-mix(in srgb,var(--c) 10%,#fff);border-radius:5px;padding:4px 6px;margin-top:4px;overflow-wrap:anywhere}
+.ev.b-olv{background:#111;color:#fff;border-left-color:#111}
+.ev.b-ogr{background:#B22222;color:#fff}
+.ev.b-tmk{background:#EA8C3F;color:#1a1a1a}
+.ev b{font-size:10px;opacity:.75;margin-right:2px}
+.ev small{display:block;opacity:.8;font-size:10.5px}
+.strip{border:1px solid var(--rule);border-radius:12px;padding:10px 12px;margin:0 0 10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.strip .k{font:800 11px 'Geist',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-right:6px}
+.strip .ev{margin:0}
+.lista{list-style:none;padding:0;margin:10px 0 0;font-size:13.5px}
+.lista li{padding:7px 0;border-top:1px solid var(--rule)}
+@media (max-width:760px){
+ .mgrid{grid-template-columns:1fr}.mgrid .dow,.cell.empty,.cell.none{display:none}
+ .cell{min-height:0;display:grid;grid-template-columns:44px 1fr;gap:0 10px;align-items:start}
+ .cell .n{grid-row:span 20}.cell .ev{grid-column:2}
+}
+/* decidir */
+.decide{background:#000;color:#F7F7F7}
+.decide h2{font:400 clamp(32px,5vw,52px)/1 'Baskervville',serif;margin:6px 0 18px}
+.dgrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.dgrid div{border:1px solid #2a2a2a;border-radius:14px;padding:14px 16px}
+.dgrid b{display:block;font:400 22px 'Baskervville',serif;margin-bottom:4px}
+.dgrid span{font-size:14px;color:#cfc9c0}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,480px));gap:18px;margin-top:18px}.prods figure{margin:0;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}.prods img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}.prods img.fit{object-fit:contain;background:#7d1a24}.prods figcaption{padding:12px 14px;font-size:14px;line-height:1.4}.prods figcaption b{display:block;font-size:15px}
+.prods figure.combo{grid-column:span 2;max-width:760px}.combo .stage{position:relative;background:#fff}.combo .stage>img{aspect-ratio:4/3;object-fit:contain}.combo .stage img.tk{position:absolute;right:4%;bottom:6%;width:52%;aspect-ratio:auto;height:auto;object-fit:initial;border-radius:6px;transform:rotate(-5deg);box-shadow:0 14px 30px rgba(0,0,0,.45)}@media(max-width:640px){.prods figure.combo{grid-column:auto}}
+.tkimgs{display:grid;gap:10px;margin-top:14px}.tkimgs img{display:block;width:100%;border-radius:8px}
+.dgrid>div{border-left-width:5px}.dgrid .d-ogr{border-left-color:#B22222}.dgrid .d-olv{border-left-color:#fff}.dgrid .d-all{border-left-color:#555}
+.tgs{margin:0 0 8px;display:flex;gap:6px;flex-wrap:wrap}.tg{font:700 10px/1 "Geist",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:999px;font-style:normal}
+.tg.b-olv{background:#fff;color:#000}.tg.b-ogr{background:#B22222;color:#fff}.tg.b-tmk{background:#EA8C3F;color:#1A1A1A}.tg.b-rob{background:#3a3a3a;color:#fff}
+/* feed */
+details.fd{margin-top:14px;border:1px solid #000;border-radius:14px;background:#fff;padding:14px 18px}
+details.fd summary{cursor:pointer;font-weight:700}
+.feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:6px 16px;margin-top:12px;font-size:13.5px}
+.feed b{font:400 18px 'Baskervville',serif;margin-right:8px}
+.quote{font:italic 400 clamp(22px,3.2vw,30px)/1.25 'Baskervville',serif;margin:0 0 6px}
+/* propostas ogro */
+.prop{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.prop .card .when{font-size:12px}
+.reco{margin-top:12px;background:#1A1A1A;color:#EBE8E5;border-radius:14px;padding:16px 20px}
+.reco b{color:#C4A46C}
+.src{font-size:13px;opacity:.7;margin-top:14px}
+.src a{opacity:1}
+
+</style>
+</head>
+<body>
+<style>
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:18px}
+.prods figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;border:1px solid rgba(0,0,0,.08)}
+.prods img{display:block;width:100%;height:auto!important;aspect-ratio:auto!important;object-fit:initial!important}
+.prods figure.combo{grid-column:auto!important;max-width:none!important}
+.prods{grid-template-columns:repeat(3,1fr)!important;align-items:start}@media(max-width:900px){.prods{grid-template-columns:1fr!important}}
+.prods figcaption{padding:12px 14px;font-size:14px;line-height:1.45}
+.prods figcaption b{display:block;font-size:15px;margin-bottom:2px}
+.combo .stage{position:relative;background:#fff}.combo .stage>img{aspect-ratio:4/3!important;object-fit:contain!important}
+.combo .stage img.tk{position:absolute;right:4%;bottom:6%;width:52%;border-radius:6px;transform:rotate(-5deg);box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.tag2{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:20px;margin-bottom:6px}
+.t-olv{background:#111;color:#fff}.t-tmk{background:#EA8C3F;color:#202020}.t-ogr{background:#B22222;color:#fff}.t-all{background:#ddd;color:#222}
+.week{display:grid;gap:12px;margin-top:18px}
+.week>div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:16px 18px;border-radius:12px;background:#fff;border:1px solid rgba(0,0,0,.08)}
+.week b.d{font-size:15px}
+.dist{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+.dist>div{padding:16px 18px;border-radius:12px;background:#fff;border:1px solid rgba(0,0,0,.08);border-left:5px solid #555}
+.dist b{display:block;margin-bottom:4px}
+@media(max-width:640px){.week>div{grid-template-columns:1fr;gap:4px}}
+</style>
+
+<nav class="nav"><div class="wrap">
+<a href="#inicio">Semanal 15/12</a><a href="#trafego">Tráfego da semana</a><a href="#noar">No ar</a><a href="#semana">Esta semana</a><a href="#tickets">Distribuição dos tickets</a>
+</div></nav>
+
+<header class="cover" id="inicio"><div class="wrap">
+<div class="logos"><img src="img/olivers.svg" alt="Øliver's"><img src="img/tmk-badge.png" alt="Temakeria Universitária"><img src="img/ogro.svg" alt="Ogro Steaks" class="ogr"></div>
+<div class="eyebrow">Marketing Grupo ROB · semanal do ROB · 15/12/2026</div>
+<h1>Dezembro<br><i>em andamento.</i></h1>
+<p>O tráfego da semana de 07 a 13/12, o que já está no ar e o que acontece até domingo. O calendário completo do mês segue no <a href="https://grupo-rob.github.io/calendario-dezembro-marcas/" target="_blank" rel="noopener" style="color:inherit">link de dezembro</a>.</p>
+<div class="facts">
+<div><b>10/12</b>Combos de Natal com a Coca-Cola no delivery da Øliver's</div>
+<div><b>14/12</b>Christmas Ticket da Øliver's nos pedidos</div>
+<div><b>15/12</b>Tickets da Temakeria e da Ogro prontos na gráfica</div>
+<div><b>16/12</b>Fotos do cardápio da ØLV SUSHI + entrega dos tickets</div>
+</div>
+</div></header>
+
+<section class="res" id="trafego"><div class="wrap sec" style="padding-bottom:56px">
+<div class="eyebrow" style="color:var(--mute)">Reports semanais da Ghost de 14/12</div>
+<h2>Tráfego da semana</h2>
+<p class="sub">De 07 a 13/12, contra 30/11 a 06/12. Na Øliver's, Meta Ads e TagMe; as contas dos franqueados de Copacabana e Lapa ficam fora do total. Na Temakeria, só Araruama tem mídia paga.</p>
+<div class="rcs"><article class="rc r-olv"><header><h3>Øliver's · rede</h3><a href="https://report.ghostlab7.com.br/olivers-pizza/2026-12-13/" target="_blank" rel="noopener">relatório completo →</a></header><div class="kpis"><div class="kpi"><b>R$ 4.618,81</b><span>investido · Meta da rede</span><small>+2,0% contra a semana anterior · Google parado desde 24/10</small></div><div class="kpi"><b>136</b><span>reservas no TagMe</span><small>1.211 pessoas · 64 vieram do Meta</small></div><div class="kpi"><b>R$ 33,75</b><span>por reserva do Meta</span><small>−18,6% contra a semana anterior</small></div><div class="kpi"><b>49</b><span>pedidos de delivery pelo Meta</span><small>eram 88 · R$ 4.777,20 no Pixel</small></div></div><div class="mini"><div><b>Salão</b><br>R$ 1.882,92 → 60 reservas, 549 pessoas · R$ 31,38 por reserva</div><div><b>Delivery</b><br>R$ 1.176,66 → 23 pedidos, R$ 51,16 cada</div><div><b>Criativos</b><br>Salão: "Variedade", 49 conversas · Delivery: "Gift Pizza PRESENTEOLV15", 8 pedidos a R$ 25,31</div></div><div class="pts"><div class="k">De olho</div><ul><li>O salão segue sendo o canal que mais devolve: reserva mais barata com a verba parecida.</li><li>Delivery caiu de 88 para 49 pedidos no Pixel e ficou acima do teto por pedido.</li><li>Google Ads segue parado desde 24/10, com o pagamento pendente.</li><li>Pra pedir à Ghost: dividir o "Todas as lojas" (R$ 1.340,16) por unidade, como o João pediu.</li></ul></div></article><article class="rc r-tmk"><header><h3>Temakeria · Araruama</h3><a href="https://report.ghostlab7.com.br/temakeria-araruama/2026-12-13/" target="_blank" rel="noopener">relatório completo →</a></header><div class="kpis"><div class="kpi"><b>63</b><span>pedidos no cardápio</span><small>recorde da loja · eram 38 · 9 por dia</small></div><div class="kpi"><b>R$ 5.805,54</b><span>faturamento no cardápio</span><small>+71% · ticket R$ 92,15</small></div><div class="kpi"><b>R$ 1.105,92</b><span>investido em mídia</span><small>−17,2% contra a semana anterior</small></div><div class="kpi"><b>R$ 17,55</b><span>de mídia por pedido</span><small>era R$ 35,15 · −50,1%</small></div></div><div class="mini"><div><b>Clientes novos</b><br>26 compraram pela primeira vez, eram 19</div><div><b>Instagram</b><br>51 dos 63 pedidos chegaram pelo link da bio</div><div><b>Criativo da semana</b><br>"Não aguento mais, chegou": 5 pedidos e 34 cadastros</div></div><div class="pts"><div class="k">De olho</div><ul><li>Melhor semana desde a inauguração, com menos verba.</li><li>Jantar concentra a venda: 54 dos 63 pedidos entre 18h e 22h59.</li><li>São Gonçalo não tem tráfego pago, só orgânico.</li></ul></div></article><article class="rc r-ogr"><header><h3>Ogro Steaks</h3></header><div class="pts"><div class="k">Em aguardo</div><ul><li>A Ogro fica fora da Ghost. Os números da semana vêm do Victor, que agora lança direto no Painel de Metas do João.</li></ul></div></article></div>
+</div></section>
+
+<section class="res" id="noar"><div class="wrap sec">
+<div class="eyebrow" style="color:var(--mute)">Campanha de Natal</div>
+<h2>No ar</h2>
+<p class="sub">O que o cliente já encontra nos pedidos e nos canais.</p>
+<div class="prods">
+<figure class="combo"><div class="stage"><img src="img/pizza-rabanada.jpg" alt="Pizza de Rabanada"><img class="tk" src="img/christmas-ticket-olv.jpg" alt="Christmas Ticket Øliver's e Coca-Cola"></div><figcaption><span class="tag2 t-olv">Øliver's</span><b>Combos de Natal + Christmas Ticket</b>Combos com Coca-Cola 2L no delivery desde 10/12, dois deles com a Pizza de Rabanada. A partir de hoje, 14/12, o Christmas Ticket vai nos pedidos até 25/12: cupom NATALOLVCOCA pro próximo pedido no cardápio próprio, 1 uso por CPF, vale até 15/01.</figcaption></figure>
+<figure><img src="img/ticket-tmk.jpg" alt="Ticket de Natal da Temakeria, frente e verso"><figcaption><span class="tag2 t-tmk">Temakeria</span><b>Ticket de Natal · pronto em 15/12</b>500 tickets pra São Gonçalo e Araruama. Cupom PRESENTENATAL: uma porção de Hot Rolls Tradicionais no próximo pedido acima de R$ 75, até 15/01/2027.</figcaption></figure>
+<figure><img src="img/christmas-ticket-ogro-frente.jpg" alt="Christmas Ticket da Ogro, frente"><img src="img/christmas-ticket-ogro-verso.jpg" alt="Christmas Ticket da Ogro, verso"><figcaption><span class="tag2 t-ogr">Ogro</span><b>Xmas Ticket · pronto em 15/12</b>1.000 tickets pras 14 lojas. Cupom NATALOGRO: R$ 30 OFF no próximo pedido, mínimo de R$ 130, até 31/01/2027.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="res" id="semana"><div class="wrap sec">
+<div class="eyebrow" style="color:var(--mute)">15 a 20/12</div>
+<h2>Esta semana</h2>
+<div class="week">
+<div><b class="d">Ter 15/12</b><span><span class="tag2 t-all">Temakeria e Ogro</span><br>Tickets saem da gráfica.</span></div>
+<div><b class="d">Qua 16/12<br>a partir das 11h30</b><span><span class="tag2 t-olv">ØLV SUSHI</span><br>Fotos do cardápio da ØLV SUSHI. No mesmo dia, dá pra gravar conteúdo da Temakeria com o pedido chegando com o ticket (a confirmar com o Emeric).</span></div>
+<div><b class="d">Qua 16/12</b><span><span class="tag2 t-all">Temakeria e Ogro</span><br>Entrega dos tickets da Temakeria São Gonçalo e da Ogro São Gonçalo. O restante vai pro time distribuir.</span></div>
+</div>
+</div></section>
+
+<section class="res" id="tickets"><div class="wrap sec" style="padding-bottom:64px">
+<div class="eyebrow" style="color:var(--mute)">Logística</div>
+<h2>Distribuição dos tickets</h2>
+<p class="sub">O marketing entrega os tickets. Os tickets seguem pelo carro da fábrica da Øliver's, e a distribuição fica com a Larissa e a Clarissa.</p>
+<div class="dist">
+<div style="border-left-color:#EA8C3F"><b>Temakeria Araruama e Ogro Araruama</b>Larissa e Clarissa se responsabilizam pela distribuição.</div>
+<div style="border-left-color:#B22222"><b>Ogro Macaé</b>Vai de Lalamove; o trâmite fica com elas.</div>
+<div style="border-left-color:#555"><b>Pedido da Clarissa</b>Enviar também pra fábrica de Macaé e pra loja de Araruama.</div>
+</div>
+</div></section>
+
+</body></html>
