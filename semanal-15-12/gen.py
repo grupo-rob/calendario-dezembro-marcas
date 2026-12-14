@@ -26,7 +26,7 @@ T_OLV = rc('r-olv', OLV + ' · rede',
   ['O salão segue sendo o canal que mais devolve: reserva mais barata com a verba parecida.',
    'Delivery caiu de 88 para 49 pedidos no Pixel e ficou acima do teto por pedido.',
    'Google Ads segue parado desde 24/10, com o pagamento pendente.',
-   'Pra pedir à Ghost: dividir o "Todas as lojas" (R$ 1.340,16) por unidade, como o João pediu.'],
+   'Pedido à Ghost em 14/12: dividir o "Todas as lojas" (R$ 1.340,16) por unidade, como o João pediu.'],
   'https://report.ghostlab7.com.br/olivers-pizza/2026-12-13/')
 
 T_TMK = rc('r-tmk', 'Temakeria · Araruama',
@@ -110,7 +110,7 @@ html = HEAD + f'''<body>
 <h2>Esta semana</h2>
 <div class="week">
 <div><b class="d">Ter 15/12</b><span><span class="tag2 t-all">Temakeria e Ogro</span><br>Tickets saem da gráfica.</span></div>
-<div><b class="d">Qua 16/12<br>a partir das 11h30</b><span><span class="tag2 t-olv">ØLV SUSHI</span><br>Fotos do cardápio da ØLV SUSHI. No mesmo dia, dá pra gravar conteúdo da Temakeria com o pedido chegando com o ticket (a confirmar com o Emeric).</span></div>
+<div><b class="d">Qua 16/12<br>a partir das 11h30</b><span><span class="tag2 t-olv">ØLV SUSHI</span><br>Fotos do cardápio da ØLV SUSHI. No mesmo dia, gravação de conteúdo da Temakeria com o pedido chegando com o ticket.</span></div>
 <div><b class="d">Qua 16/12</b><span><span class="tag2 t-all">Temakeria e Ogro</span><br>Entrega dos tickets da Temakeria São Gonçalo e da Ogro São Gonçalo. O restante vai pro time distribuir.</span></div>
 </div>
 </div></section>
