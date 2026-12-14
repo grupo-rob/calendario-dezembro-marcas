@@ -22,9 +22,12 @@ T_OLV = rc('r-olv', OLV + ' · rede',
   + kpi('49', 'pedidos de delivery pelo Meta', 'eram 88 · R$ 4.777,20 no Pixel'),
   '<div><b>Salão</b><br>R$ 1.882,92 → 60 reservas, 549 pessoas · R$ 31,38 por reserva</div>'
   '<div><b>Delivery</b><br>R$ 1.176,66 → 23 pedidos, R$ 51,16 cada</div>'
-  '<div><b>Criativos</b><br>Salão: "Variedade", 49 conversas · Delivery: "Gift Pizza PRESENTEOLV15", 8 pedidos a R$ 25,31</div>',
+  '<div><b>Copacabana</b> · conta do franqueado · <a href="https://report.ghostlab7.com.br/olivers-copacabana/2026-12-13/" target="_blank" rel="noopener">report</a><br>R$ 1.153,15 → 14 pedidos, R$ 1.329,60 no Pixel · R$ 82,37 por pedido · eram 12</div>'
+  '<div><b>Lapa</b> · conta do franqueado · <a href="https://report.ghostlab7.com.br/olivers-lapa/2026-12-13/" target="_blank" rel="noopener">report</a><br>R$ 391,57 → 22 pedidos, R$ 2.617,00 no Pixel · R$ 17,80 por pedido · eram 16 · 60 cadastros</div>',
   ['O salão segue sendo o canal que mais devolve: reserva mais barata com a verba parecida.',
    'Delivery caiu de 88 para 49 pedidos no Pixel e ficou acima do teto por pedido.',
+   'Criativos: "Variedade" puxou o salão (49 conversas) e "Gift Pizza PRESENTEOLV15" o delivery (8 pedidos a R$ 25,31).',
+   'Copacabana: 30,5% da verba foi pro vídeo de marca, e o pedido do delivery saiu a R$ 57,24. Lapa subiu a venda no Pixel de R$ 1.566,80 para R$ 2.617,00 (+67%) com o mesmo investimento.',
    'Google Ads segue parado desde 24/10, com o pagamento pendente.',
    'Pedido à Ghost em 14/12: dividir o "Todas as lojas" (R$ 1.340,16) por unidade, como o João pediu.'],
   'https://report.ghostlab7.com.br/olivers-pizza/2026-12-13/')
@@ -90,7 +93,7 @@ html = HEAD + f'''<body>
 <section class="res" id="trafego"><div class="wrap sec" style="padding-bottom:56px">
 <div class="eyebrow" style="color:var(--mute)">Reports semanais da Ghost de 14/12</div>
 <h2>Tráfego da semana</h2>
-<p class="sub">De 07 a 13/12, contra 30/11 a 06/12. Na {OLV}, Meta Ads e TagMe; as contas dos franqueados de Copacabana e Lapa ficam fora do total. Na Temakeria, só Araruama tem mídia paga.</p>
+<p class="sub">De 07 a 13/12, contra 30/11 a 06/12. Na {OLV}, Meta Ads e TagMe da rede; Copacabana e Lapa são contas dos franqueados, com report próprio, fora do total da rede. Na Temakeria, só Araruama tem mídia paga.</p>
 <div class="rcs">{T_OLV}{T_TMK}{T_OGR}</div>
 </div></section>
 
