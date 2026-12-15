@@ -45,10 +45,20 @@ T_TMK = rc('r-tmk', 'Temakeria · Araruama',
    'São Gonçalo não tem tráfego pago, só orgânico.'],
   'https://report.ghostlab7.com.br/temakeria-araruama/2026-12-13/')
 
-T_OGR = ('<article class="rc r-ogr"><header><h3>Ogro Steaks</h3></header>'
-  '<div class="pts"><div class="k">Em aguardo</div>'
-  + ul(['A Ogro fica fora da Ghost. Os números da semana vêm do Victor, que agora lança direto no Painel de Metas do João.']) +
-  '</div></article>')
+T_OGR = rc('r-ogr', 'Ogro Steaks',
+  kpi('R$ 646', 'investido no Meta Ads', 'era R$ 2.492 na semana da inauguração · −74% · toda a verba em São Gonçalo')
+  + kpi('124 mil', 'views no Instagram', 'eram 220 mil · −44% · ainda 12x o nível de antes dos anúncios')
+  + kpi('+700', 'seguidores no Instagram', '2.178 em duas semanas')
+  + kpi('30 mil', 'views no Facebook', 'eram 131 mil · −77%'),
+  '<div><b>#03 Tráfego pra LP de SG</b><br>R$ 381 → 166 páginas carregadas · R$ 2,30 cada, 2x mais caro</div>'
+  '<div><b>#01 Vídeo de engajamento SG</b><br>R$ 146 → 1.116 visitas ao perfil · R$ 0,13 · acabou em 10/12</div>'
+  '<div><b>#05 Tráfego pro Cardápio Digital</b><br>R$ 118 → 75 cardápios abertos · R$ 1,58 · cada pessoa viu 10,6 vezes</div>',
+  ['A queda acompanha a verba: o vídeo de engajamento acabou em 10/12. De 11 a 13/12 o Instagram ficou estável, entre 15 e 16 mil views por dia, quase só com orgânico.',
+   'Sem anúncio, rodou mais o que pede participação ("Acerte e ganhe um Ogro Bells", 8,4 mil views) e o que mostra quem faz o lanche (Jimmy e Igor, 5,6 mil).',
+   'O Facebook só se mexe com verba: não esperar resultado orgânico dele.',
+   'Próximo passo: criativo e público novos pra #05 e decisão da campanha de reconquista de SG.',
+   'TikTok ainda não entra na medição.'],
+  'https://grupo-rob.github.io/caderno-victorpob/geral/#dezembro').replace('relatório completo →','caderno do Victor →')
 
 # ---------- página ----------
 html = HEAD + f'''<body>
